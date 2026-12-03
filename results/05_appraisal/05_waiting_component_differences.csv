@@ -1,15 +1,15 @@
 ﻿comparator,population,scenario_count,component,mean_difference_MCHF
-staged1,all,200,CAPEX,4.0694745605628935
-staged1,all,200,OPEX,3.807047244825375
+staged1,all,200,CAPEX,4.110023773214516
+staged1,all,200,OPEX,3.8526232676508267
 staged1,all,200,Residual value,0.0
-staged1,all,200,Time and access,-13.504034915284432
+staged1,all,200,Time and access,-2.42485968393893
 staged1,all,200,Crowding,0.0
-staged1,all,200,Other effects,1.6385437300452954
-staged1,all,200,Net NPV change,-3.988969379849368
-static2,all,200,CAPEX,7.188654189054563
-static2,all,200,OPEX,6.988287518985137
+staged1,all,200,Other effects,1.6431768688961477
+staged1,all,200,Net NPV change,7.180964225822318
+static2,all,200,CAPEX,6.328123426800069
+static2,all,200,OPEX,6.114855261483887
 static2,all,200,Residual value,0.0
-static2,all,200,Time and access,-34.041938507473866
+static2,all,200,Time and access,-12.532402025225474
 static2,all,200,Crowding,0.0
-static2,all,200,Other effects,2.194974435298002
-static2,all,200,Net NPV change,-17.67002236413522
+static2,all,200,Other effects,2.237811665508516
+static2,all,200,Net NPV change,2.148388328565561

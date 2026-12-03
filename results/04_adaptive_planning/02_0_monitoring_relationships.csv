@@ -1,31 +1,37 @@
 ﻿comparison,monitoring_indicator,outcome,monitoring_unit,outcome_unit,n,r_squared,slope,spearman_r,outcome_range
-baseline,pt_share,pt_share,%,%,40,0.9976,2.190e+00,0.997,3.7297
-baseline,pt_share,pt_bike_share,%,%,40,0.9763,5.538e-01,0.982,0.9855
-baseline,car_share,pt_share,%,%,40,0.0122,4.449e-01,0.076,3.7297
-baseline,car_share,pt_bike_share,%,%,40,0.0288,1.744e-01,0.1328,0.9855
-baseline,pt_trips,pt_share,person-trips/peak hour,%,40,0.8145,1.117e-03,0.9051,3.7297
-baseline,pt_trips,pt_bike_share,person-trips/peak hour,%,40,0.7598,2.759e-04,0.8644,0.9855
-baseline,bike_trips,pt_share,person-trips/peak hour,%,40,0.7195,-5.414e-04,-0.8415,3.7297
-baseline,bike_trips,pt_bike_share,person-trips/peak hour,%,40,0.7792,-1.440e-04,-0.8822,0.9855
-baseline,car_share_trips,pt_share,%,%,40,0.2218,2.162e+00,0.5236,3.7297
-baseline,car_share_trips,pt_bike_share,%,%,40,0.267,6.064e-01,0.5685,0.9855
-stage1_change,pt_share,pt_share,%,percentage points,40,0.0322,-4.377e-03,-0.1319,0.047
-stage1_change,pt_share,pt_bike_share,%,percentage points,40,0.0498,-8.272e-04,-0.1582,0.0073
-stage1_change,car_share,pt_share,%,percentage points,40,0.145,-1.702e-02,-0.3856,0.047
-stage1_change,car_share,pt_bike_share,%,percentage points,40,0.1439,-2.578e-03,-0.3897,0.0073
-stage1_change,pt_trips,pt_share,person-trips/peak hour,percentage points,40,0.0306,2.408e-06,0.2045,0.047
-stage1_change,pt_trips,pt_bike_share,person-trips/peak hour,percentage points,40,0.0169,2.720e-07,0.178,0.0073
-stage1_change,bike_trips,pt_share,person-trips/peak hour,percentage points,40,0.1818,3.027e-06,0.3949,0.047
-stage1_change,bike_trips,pt_bike_share,person-trips/peak hour,percentage points,40,0.2112,4.961e-07,0.4133,0.0073
-stage1_change,car_share_trips,pt_share,%,percentage points,40,0.0693,-1.345e-02,-0.2799,0.047
-stage1_change,car_share_trips,pt_bike_share,%,percentage points,40,0.0789,-2.180e-03,-0.2938,0.0073
-stage2_change,pt_share,pt_share,%,percentage points,40,0.006,-2.435e-03,-0.0617,0.0538
-stage2_change,pt_share,pt_bike_share,%,percentage points,40,0.028,-7.827e-04,-0.1544,0.0083
-stage2_change,car_share,pt_share,%,percentage points,40,0.0001,-6.827e-04,0.009,0.0538
-stage2_change,car_share,pt_bike_share,%,percentage points,40,0.001,-2.650e-04,-0.0141,0.0083
-stage2_change,pt_trips,pt_share,person-trips/peak hour,percentage points,40,0.0883,5.295e-06,0.278,0.0538
-stage2_change,pt_trips,pt_bike_share,person-trips/peak hour,percentage points,40,0.0448,5.586e-07,0.1949,0.0083
-stage2_change,bike_trips,pt_share,person-trips/peak hour,percentage points,40,0.0216,1.349e-06,0.1111,0.0538
-stage2_change,bike_trips,pt_bike_share,person-trips/peak hour,percentage points,40,0.0524,3.116e-07,0.1992,0.0083
-stage2_change,car_share_trips,pt_share,%,percentage points,40,0.016,8.363e-03,0.1017,0.0538
-stage2_change,car_share_trips,pt_bike_share,%,percentage points,40,0.0053,7.136e-04,0.0411,0.0083
+baseline,pt_share,pt_trips,%,person-trips/peak hour,40,0.8608,3.662e+03,0.9229,7556.9074
+baseline,pt_share,pt_share_trips,%,%,40,0.9719,2.006e+00,0.9795,3.4904
+baseline,car_share,pt_trips,%,person-trips/peak hour,40,0.0014,-2.685e+02,-0.1071,7556.9074
+baseline,car_share,pt_share_trips,%,%,40,0.0375,7.228e-01,0.1477,3.4904
+baseline,pt_trips,pt_trips,person-trips/peak hour,person-trips/peak hour,40,0.9978,2.227e+00,0.9974,7556.9074
+baseline,pt_trips,pt_share_trips,person-trips/peak hour,%,40,0.7222,9.765e-04,0.8405,3.4904
+baseline,pt_share_trips,pt_trips,%,person-trips/peak hour,40,0.7655,3.678e+03,0.8642,7556.9074
+baseline,pt_share_trips,pt_share_trips,%,%,40,0.9994,2.166e+00,0.9994,3.4904
+baseline,bike_trips,pt_trips,person-trips/peak hour,person-trips/peak hour,40,0.4588,-7.785e-01,-0.6649,7556.9074
+baseline,bike_trips,pt_share_trips,person-trips/peak hour,%,40,0.7964,-5.286e-04,-0.8829,3.4904
+baseline,car_share_trips,pt_trips,%,person-trips/peak hour,40,0.1367,3.056e+03,0.3814,7556.9074
+baseline,car_share_trips,pt_share_trips,%,%,40,0.2761,2.239e+00,0.5668,3.4904
+stage1_change,pt_share,pt_trips,%,person-trips/peak hour,40,0.0339,-3.086e+00,-0.1169,32.0839
+stage1_change,pt_share,pt_share_trips,%,percentage points,40,0.0337,-1.668e-03,-0.1188,0.0176
+stage1_change,car_share,pt_trips,%,person-trips/peak hour,40,0.1491,-1.186e+01,-0.3812,32.0839
+stage1_change,car_share,pt_share_trips,%,percentage points,40,0.1517,-6.492e-03,-0.3891,0.0176
+stage1_change,pt_trips,pt_trips,person-trips/peak hour,person-trips/peak hour,40,0.0284,1.595e-03,0.218,32.0839
+stage1_change,pt_trips,pt_share_trips,person-trips/peak hour,percentage points,40,0.029,8.746e-07,0.2165,0.0176
+stage1_change,pt_share_trips,pt_trips,%,person-trips/peak hour,40,0.1022,-5.701e+00,-0.2505,32.0839
+stage1_change,pt_share_trips,pt_share_trips,%,percentage points,40,0.1017,-3.088e-03,-0.2531,0.0176
+stage1_change,bike_trips,pt_trips,person-trips/peak hour,person-trips/peak hour,40,0.1879,2.114e-03,0.3814,32.0839
+stage1_change,bike_trips,pt_share_trips,person-trips/peak hour,percentage points,40,0.1887,1.150e-06,0.3859,0.0176
+stage1_change,car_share_trips,pt_trips,%,person-trips/peak hour,40,0.0737,-9.522e+00,-0.2704,32.0839
+stage1_change,car_share_trips,pt_share_trips,%,percentage points,40,0.0751,-5.218e-03,-0.2773,0.0176
+stage2_change,pt_share,pt_trips,%,person-trips/peak hour,40,0.0068,-1.794e+00,-0.061,37.7942
+stage2_change,pt_share,pt_share_trips,%,percentage points,40,0.0074,-9.579e-04,-0.0625,0.0194
+stage2_change,car_share,pt_trips,%,person-trips/peak hour,40,0.0036,-2.416e+00,-0.0415,37.7942
+stage2_change,car_share,pt_share_trips,%,percentage points,40,0.0015,-7.815e-04,-0.0238,0.0194
+stage2_change,pt_trips,pt_trips,person-trips/peak hour,person-trips/peak hour,40,0.0895,3.687e-03,0.288,37.7942
+stage2_change,pt_trips,pt_share_trips,person-trips/peak hour,percentage points,40,0.0852,1.832e-06,0.2829,0.0194
+stage2_change,pt_share_trips,pt_trips,%,person-trips/peak hour,40,0.0349,-4.338e+00,-0.1625,37.7942
+stage2_change,pt_share_trips,pt_share_trips,%,percentage points,40,0.0355,-2.228e-03,-0.1612,0.0194
+stage2_change,bike_trips,pt_trips,person-trips/peak hour,person-trips/peak hour,40,0.0324,1.143e-03,0.152,37.7942
+stage2_change,bike_trips,pt_share_trips,person-trips/peak hour,percentage points,40,0.0289,5.499e-07,0.1385,0.0194
+stage2_change,car_share_trips,pt_trips,%,person-trips/peak hour,40,0.0064,3.642e+00,0.0484,37.7942
+stage2_change,car_share_trips,pt_share_trips,%,percentage points,40,0.0096,2.284e-03,0.0672,0.0194

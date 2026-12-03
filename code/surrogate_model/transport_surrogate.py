@@ -169,6 +169,47 @@ def _check_model_inputs(manifest, stage_specs, root):
             raise SurrogateError("Saved GP physical inputs differ from current configuration.")
 
 
+def accept_updated_stage_settings(project_root=None, *, note, artifact_dir=None):
+    """Reuse the fitted road-delay GP after package (stage) settings changed.
+
+    Only infrastructure-stage settings may differ; any other physical change
+    (data, corridor, input domain) still requires a rebuild. The GP keeps
+    predicting road delays learned with the previous stage settings, while the
+    response table must then be prepared again so every PT, bike, access and
+    welfare metric uses the current packages. The previous settings and the
+    reason are stored under ``compatibility`` in the manifest.
+    """
+    import parameters as p
+    import stages
+    from datetime import date
+    root = Path(project_root) if project_root is not None else Path(__file__).resolve().parents[2]
+    directory = Path(artifact_dir) if artifact_dir is not None else root / "data/processed/transport_surrogate"
+    path = directory / "manifest.json"
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    saved = manifest.get("portable_model_inputs")
+    if saved is None:
+        raise SurrogateError("This artifact has no portable model inputs to compare.")
+    current = portable_model_inputs(stages.get_stages(p.NOMINAL_PARAMS))
+    changed = _input_changes(saved, current)
+    if not changed:
+        return []
+    other = [name for name in changed if not name.startswith(("stages.", "section_signatures."))]
+    if other:
+        raise SurrogateError("Only stage settings can be accepted without a rebuild; also changed: "
+                             + ", ".join(other))
+    compatibility = dict(manifest.get("compatibility", {}))
+    compatibility.setdefault("trained_portable_model_inputs", saved)
+    compatibility["model_fingerprint"] = stable_fingerprint(current)
+    compatibility.setdefault("accepted_stage_changes", []).append(
+        {"date": date.today().isoformat(), "changed": changed, "note": note})
+    manifest["compatibility"] = compatibility
+    manifest["portable_model_inputs"] = current
+    temporary = directory / "compatibility_manifest.tmp.json"
+    temporary.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary.replace(path)
+    return changed
+
+
 def equation_identity(roots, source_texts=None):
     """Hash selected calculations and local dependencies without presentation text."""
     class WithoutDocstrings(ast.NodeTransformer):
