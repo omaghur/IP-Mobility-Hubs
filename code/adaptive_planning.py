@@ -74,7 +74,10 @@ DEFAULT_TRIGGERS = {
     # Trigger 1: Section demand -> package 1 (local stations and access)
     "trigger1": {
         "signpost":        "pt_share",
-        "threshold":       0.34,
+        # NB05 5.1 best tested threshold (mean NPV, car time excluded); was 0.34.
+        # It lies at the search boundary above the observed P95 (0.366): on NPV alone
+        # the hub is practically never built.
+        "threshold":       0.391,
         "operator":        ">",
         "persistence":     2,       # Consecutive annual observations meeting the rule
         "lead_time":       8,       # Years of planning and construction ofa mobility hub. Zug Nord and Bulle as examples.
@@ -82,7 +85,10 @@ DEFAULT_TRIGGERS = {
     # Trigger 2: car PKM share at or below the selected threshold signals a sustained shift away from cars.
     "trigger2": {
         "signpost":        "car_share",
-        "threshold":       0.479, # The trigger threshold is based on the Year-12 median car_share in the Stage 0 baseline. # car_share is used as a proxy for a shift away from car
+        # NB05 5.1 best tested threshold (mean NPV, car time excluded); was 0.479, the
+        # Year-12 baseline median. 0.497 is above the Year-1 value (0.4925), so the
+        # access network is decided after the 2-year persistence check, i.e. built early.
+        "threshold":       0.497, # car_share is used as a proxy for a shift away from car
         "operator":        "<=",
         "persistence":     2,
         # Years of tunnel planning and construction after the decision.

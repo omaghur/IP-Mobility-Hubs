@@ -1,8 +1,8 @@
 ﻿index,Difference (CHF million),scenario,comparator
-CAPEX,-0.2147829672149122,0,staged1
-OPEX,1.4818654703020093,0,staged1
+CAPEX,8.263268142352675,0,staged1
+OPEX,4.102634802851348,0,staged1
 Residual value,0.0,0,staged1
-Time and access,-2.1420647455061044,0,staged1
+Time and access,2.2453746931369096,0,staged1
 Crowding,0.0,0,staged1
-Other effects,1.3383128871051895,0,staged1
-Total NPV difference,0.46333064467762597,0,staged1
+Other effects,5.255264009726318,0,staged1
+Total NPV difference,19.866541648065322,0,staged1

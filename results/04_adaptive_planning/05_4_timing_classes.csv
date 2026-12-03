@@ -1,8 +1,8 @@
 ﻿timing_class,Stage 1,Stage 2
 Initial shortfall; opens,0.0,0.0
 Initial shortfall; not opened,0.0,0.0
-Opens by first failure,0.0,55.0
-Opens after first failure,15.0,1.5
-Reference failure; not opened,40.0,0.0
-Opens without reference failure,45.0,43.5
-No reference failure or opening,0.0,0.0
+Opens by first failure,0.0,56.5
+Opens after first failure,0.0,0.0
+Reference failure; not opened,55.0,0.0
+Opens without reference failure,0.0,43.5
+No reference failure or opening,45.0,0.0
