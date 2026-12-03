@@ -405,6 +405,15 @@ STRUCTURAL_UNCERTAINTIES = {  # Distributions for selected general parameters; n
         "minimum": 19.89,
         "maximum": 33.15,
     },
+    "C_TT_PT_ACCESS": {  # PT access/egress time value; values ~95% of our user benefits (C_TT_PT is in-vehicle only).
+        # Same +/-25% range as C_TT_PT around the nominal 26.52 CHF/person-hour.
+        "category": "post_modelling",
+        "use": "sensitivity",
+        "transient": False,
+        "distribution": "uniform",
+        "minimum": 19.89,
+        "maximum": 33.15,
+    },
     "C_TT_CAR": {  # Car value-of-time sensitivity, including congestion time.
         "category": "post_modelling",
         "use": "sensitivity",
