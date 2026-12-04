@@ -1,3 +1,5 @@
 ﻿scenario,package,package_label,decision_year,scheduled_opening_year,opening_year,status,route
+36,1,Stage 1,32.0,40.0,40.0,Open within horizon,Baseline → Stage 2 → Both
+36,2,Stage 2,3.0,7.0,7.0,Open within horizon,Baseline → Stage 2 → Both
 0,1,Stage 1,,,,No decision,Baseline → Stage 2 only
 0,2,Stage 2,3.0,7.0,7.0,Open within horizon,Baseline → Stage 2 only

@@ -1,9 +1,9 @@
 ﻿requirement,failure_percent,mean_failure_years,configuration
-PT passengers >= 43000 person-trips/peak hour (Years 20–40),42.5,4.52,Stage 0 – Baseline Network
-PT trip share >= 23.5 % (Years 20–40),53.0,9.56,Stage 0 – Baseline Network
-PT passengers >= 43000 person-trips/peak hour (Years 20–40),42.5,4.5,Package 1: Leitbild station hub Forch
-PT trip share >= 23.5 % (Years 20–40),53.0,9.54,Package 1: Leitbild station hub Forch
-PT passengers >= 43000 person-trips/peak hour (Years 20–40),41.5,4.44,Stage 2 - Acces in non-motorized transport and public transport
-PT trip share >= 23.5 % (Years 20–40),52.0,9.48,Stage 2 - Acces in non-motorized transport and public transport
-PT passengers >= 43000 person-trips/peak hour (Years 20–40),42.5,4.47,Both packages - hub and access network
-PT trip share >= 23.5 % (Years 20–40),52.5,9.53,Both packages - hub and access network
+PT passengers >= 43000 person-trips/peak hour (Years 20–40),36.5,3.52,Stage 0 – Baseline Network
+PT trip share >= 23.5 % (Years 20–40),44.0,7.8,Stage 0 – Baseline Network
+PT passengers >= 43000 person-trips/peak hour (Years 20–40),36.5,3.52,Package 1: Leitbild station hub Forch
+PT trip share >= 23.5 % (Years 20–40),44.0,7.84,Package 1: Leitbild station hub Forch
+PT passengers >= 43000 person-trips/peak hour (Years 20–40),36.0,3.48,Stage 2 - Acces in non-motorized transport and public transport
+PT trip share >= 23.5 % (Years 20–40),42.0,7.74,Stage 2 - Acces in non-motorized transport and public transport
+PT passengers >= 43000 person-trips/peak hour (Years 20–40),36.0,3.47,Both packages - hub and access network
+PT trip share >= 23.5 % (Years 20–40),42.0,7.74,Both packages - hub and access network

@@ -1,5 +1,5 @@
 ﻿requirement,plan,box_source,density_in_plan,coverage_in_plan
-1: pt_trips >= 43000,baseline,baseline,1.0,0.4470588235294118
-1: pt_trips >= 43000,adaptive,adaptive,1.0,0.4578313253012048
-2: pt_share_trips >= 0.235,baseline,baseline,1.0,0.5660377358490566
-2: pt_share_trips >= 0.235,adaptive,adaptive,1.0,0.5769230769230769
+1: pt_trips >= 43000,baseline,baseline,1.0,0.589041095890411
+1: pt_trips >= 43000,adaptive,adaptive,1.0,0.5972222222222222
+2: pt_share_trips >= 0.235,baseline,baseline,1.0,0.5454545454545454
+2: pt_share_trips >= 0.235,adaptive,adaptive,1.0,0.5119047619047619

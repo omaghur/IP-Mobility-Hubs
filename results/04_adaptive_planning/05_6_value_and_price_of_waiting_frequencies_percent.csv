@@ -1,3 +1,3 @@
-﻿comparator,Lower expenditure; no more failure
-staged1,100.0
-staged2,100.0
+﻿comparator,Lower expenditure; more failure,Lower expenditure; no more failure
+staged1,0.5,99.5
+staged2,0.5,99.5

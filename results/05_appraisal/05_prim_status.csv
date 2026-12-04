@@ -1,10 +1,10 @@
 ﻿mechanism,plan,scenarios,failures,failure_share,status,accepted,density,coverage,selected_step,density_threshold
-negative_npv,staged1,200,105,0.525,Qualifying box,True,0.7777777777777778,0.8666666666666667,5.0,0.75
-negative_npv,static2,200,8,0.04,Too few cases: need 15 per class,False,,,,0.75
+negative_npv,staged1,200,51,0.255,Qualifying box,True,0.7777777777777778,0.8235294117647058,12.0,0.75
+negative_npv,static2,200,0,0.0,No failures,False,,,,0.75
 negative_npv,flexible,200,0,0.0,No failures,False,,,,0.75
-requirement_1,staged1,200,85,0.425,Qualifying box,True,0.7659574468085106,0.8470588235294118,7.0,0.75
-requirement_1,static2,200,85,0.425,Qualifying box,True,0.7659574468085106,0.8470588235294118,7.0,0.75
-requirement_1,flexible,200,83,0.415,Qualifying box,True,0.7553191489361702,0.8554216867469879,7.0,0.75
-requirement_2,staged1,200,105,0.525,Qualifying box,True,0.7769230769230769,0.9619047619047619,4.0,0.75
-requirement_2,static2,200,105,0.525,Qualifying box,True,0.7769230769230769,0.9619047619047619,4.0,0.75
-requirement_2,flexible,200,104,0.52,Qualifying box,True,0.7692307692307693,0.9615384615384616,4.0,0.75
+requirement_1,staged1,200,72,0.36,Qualifying box,True,0.76,0.7916666666666666,9.0,0.75
+requirement_1,static2,200,72,0.36,Qualifying box,True,0.76,0.7916666666666666,9.0,0.75
+requirement_1,flexible,200,72,0.36,Qualifying box,True,0.76,0.7916666666666666,9.0,0.75
+requirement_2,staged1,200,84,0.42,Qualifying box,True,0.7619047619047619,0.9523809523809523,6.0,0.75
+requirement_2,static2,200,84,0.42,Qualifying box,True,0.7619047619047619,0.9523809523809523,6.0,0.75
+requirement_2,flexible,200,84,0.42,Qualifying box,True,0.7619047619047619,0.9523809523809523,6.0,0.75

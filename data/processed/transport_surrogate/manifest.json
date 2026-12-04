@@ -1,7 +1,7 @@
 {
   "format_version": 3,
   "emulator_kind": "pooled_od_delay_gp",
-  "method": "Pooled one-hot ARD Matérn-5/2 GP of full directional OD delays; no PCA",
+  "method": "Pooled one-hot ARD Mat\u00e9rn-5/2 GP of full directional OD delays; no PCA",
   "artifact_file": "od_emulator.joblib",
   "input_names": [
     "PASSENGER_DEMAND_GROWTH",
@@ -280,10 +280,10 @@
     "G57"
   ],
   "od_labels_hash": "1083f3d0ada94c937f8e",
-  "n_train_total": 100,
-  "n_validation_total": 20,
+  "n_train_total": 150,
+  "n_validation_total": 32,
   "adaptive_fill_in": {
-    "enabled": false,
+    "enabled": true,
     "max_points": 20,
     "batch_size": 4,
     "targets": {
@@ -291,7 +291,7 @@
     },
     "points_added": 0,
     "final_holdout_metrics": {
-      "weighted_rmse_min": 0.17631501447547218
+      "weighted_rmse_min": 0.1454796160833336
     },
     "target_reached": true
   },
@@ -395,7 +395,57 @@
     "train_096",
     "train_097",
     "train_098",
-    "train_099"
+    "train_099",
+    "train_100",
+    "train_101",
+    "train_102",
+    "train_103",
+    "train_104",
+    "train_105",
+    "train_106",
+    "train_107",
+    "train_108",
+    "train_109",
+    "train_110",
+    "train_111",
+    "train_112",
+    "train_113",
+    "train_114",
+    "train_115",
+    "train_116",
+    "train_117",
+    "train_118",
+    "train_119",
+    "train_120",
+    "train_121",
+    "train_122",
+    "train_123",
+    "train_124",
+    "train_125",
+    "train_126",
+    "train_127",
+    "train_128",
+    "train_129",
+    "train_130",
+    "train_131",
+    "train_132",
+    "train_133",
+    "train_134",
+    "train_135",
+    "train_136",
+    "train_137",
+    "train_138",
+    "train_139",
+    "train_140",
+    "train_141",
+    "train_142",
+    "train_143",
+    "train_144",
+    "train_145",
+    "train_146",
+    "train_147",
+    "train_148",
+    "train_149"
   ],
   "validation_record_ids": [
     "test_000_stage0",
@@ -417,32 +467,44 @@
     "test_004_stage0",
     "test_004_stage1",
     "test_004_stage2",
-    "test_004_stage3"
+    "test_004_stage3",
+    "test_005_stage0",
+    "test_005_stage1",
+    "test_005_stage2",
+    "test_005_stage3",
+    "test_006_stage0",
+    "test_006_stage1",
+    "test_006_stage2",
+    "test_006_stage3",
+    "test_007_stage0",
+    "test_007_stage1",
+    "test_007_stage2",
+    "test_007_stage3"
   ],
-  "design_sha256": "38608451b2897cda5aa9e344a15468e2794cd874438b496676a5ba199fef5300",
+  "design_sha256": "9eeb5d996becd54c2f19bfc175feab5c85a73ee94df7058d8a2a11074348c505",
   "training_counts_by_stage": {
-    "0": 25,
-    "1": 25,
-    "2": 25,
-    "3": 25
+    "0": 38,
+    "1": 38,
+    "2": 37,
+    "3": 37
   },
   "seed": 42,
   "design": "continuous LHS with balanced stage labels; independent paired-stage LHS holdout",
-  "model_fingerprint": "38794950c97d91107f48",
-  "cache_namespace": "51ded5c8cb9ca2c93bdc",
+  "model_fingerprint": "4a9974cc23a8ff96077e",
+  "cache_namespace": "8875977c8a0950ea7d25",
   "portable_model_inputs": {
     "identity_version": 3,
     "corridor": {
       "mode": "zones",
       "municipalities": [
-        "Dübendorf",
+        "D\u00fcbendorf",
         "Egg",
-        "Fällanden",
-        "Küsnacht (ZH)",
+        "F\u00e4llanden",
+        "K\u00fcsnacht (ZH)",
         "Maur",
         "Zollikon",
         "Zumikon",
-        "Zürich"
+        "Z\u00fcrich"
       ],
       "zone_ids": [
         "15401011",
@@ -602,7 +664,7 @@
             "area_pairs": [
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Zollikon"
@@ -610,7 +672,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Zumikon"
@@ -618,15 +680,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Maur"
@@ -634,7 +696,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Egg"
@@ -642,18 +704,18 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -669,7 +731,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
@@ -693,7 +755,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -701,7 +763,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -709,7 +771,7 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
@@ -733,7 +795,7 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -741,12 +803,12 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
                   "municipality_name": "Maur"
@@ -754,7 +816,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
                   "municipality_name": "Egg"
@@ -762,18 +824,18 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -789,7 +851,7 @@
                   "municipality_name": "Maur"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -797,7 +859,7 @@
                   "municipality_name": "Maur"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -805,7 +867,7 @@
                   "municipality_name": "Egg"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -813,15 +875,15 @@
                   "municipality_name": "Egg"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               }
             ],
@@ -967,7 +1029,7 @@
             "area_pairs": [
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Zollikon"
@@ -975,7 +1037,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Zumikon"
@@ -983,15 +1045,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Maur"
@@ -999,7 +1061,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Egg"
@@ -1007,18 +1069,18 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1034,7 +1096,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
@@ -1058,7 +1120,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1066,7 +1128,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1074,7 +1136,7 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
@@ -1098,7 +1160,7 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1106,12 +1168,12 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
                   "municipality_name": "Maur"
@@ -1119,7 +1181,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
                   "municipality_name": "Egg"
@@ -1127,18 +1189,18 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1154,7 +1216,7 @@
                   "municipality_name": "Maur"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1162,7 +1224,7 @@
                   "municipality_name": "Maur"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1170,7 +1232,7 @@
                   "municipality_name": "Egg"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1178,15 +1240,15 @@
                   "municipality_name": "Egg"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               }
             ],
@@ -1345,7 +1407,7 @@
             "area_pairs": [
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Zollikon"
@@ -1353,7 +1415,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Zumikon"
@@ -1361,15 +1423,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Maur"
@@ -1377,7 +1439,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
                   "municipality_name": "Egg"
@@ -1385,18 +1447,18 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Zürich"
+                  "municipality_name": "Z\u00fcrich"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1412,7 +1474,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
@@ -1436,7 +1498,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1444,7 +1506,7 @@
                   "municipality_name": "Zollikon"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1452,7 +1514,7 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 }
               },
               {
@@ -1476,7 +1538,7 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1484,12 +1546,12 @@
                   "municipality_name": "Zumikon"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
                   "municipality_name": "Maur"
@@ -1497,7 +1559,7 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
                   "municipality_name": "Egg"
@@ -1505,18 +1567,18 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Küsnacht (ZH)"
+                  "municipality_name": "K\u00fcsnacht (ZH)"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1532,7 +1594,7 @@
                   "municipality_name": "Maur"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1540,7 +1602,7 @@
                   "municipality_name": "Maur"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
@@ -1548,7 +1610,7 @@
                   "municipality_name": "Egg"
                 },
                 "destination": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 }
               },
               {
@@ -1556,15 +1618,15 @@
                   "municipality_name": "Egg"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               },
               {
                 "origin": {
-                  "municipality_name": "Fällanden"
+                  "municipality_name": "F\u00e4llanden"
                 },
                 "destination": {
-                  "municipality_name": "Dübendorf"
+                  "municipality_name": "D\u00fcbendorf"
                 }
               }
             ],
@@ -1778,14 +1840,14 @@
   },
   "cache_contract": {
     "format_version": 3,
-    "model_fingerprint": "38794950c97d91107f48",
+    "model_fingerprint": "4a9974cc23a8ff96077e",
     "reference_equations": "d657e21ae87ab33a0428",
     "solver_settings": {
       "stopping_rule": "road_relative_gap",
       "min_iterations": 8,
-      "max_iterations": 64,
+      "max_iterations": 100,
       "check_every": 4,
-      "road_gap_threshold": 0.02,
+      "road_gap_threshold": 0.01,
       "od_threshold": 0.0,
       "drive_occupancy": 1.14
     },
@@ -1795,77 +1857,77 @@
   "training_solver_settings": {
     "stopping_rule": "road_relative_gap",
     "min_iterations": 8,
-    "max_iterations": 64,
+    "max_iterations": 100,
     "check_every": 4,
-    "road_gap_threshold": 0.02,
+    "road_gap_threshold": 0.01,
     "od_threshold": 0.0,
     "drive_occupancy": 1.14
   },
-  "source_fingerprint": "ab0ec1043ac1f92d3b8d",
+  "source_fingerprint": "68ac2266638ed38a0efe",
   "source_convergence_passed": true,
   "gp_diagnostics": {
     "mode": "pooled",
     "stage_counts": {
-      "0": 25,
-      "1": 25,
-      "2": 25,
-      "3": 25
+      "0": 38,
+      "1": 38,
+      "2": 37,
+      "3": 37
     },
     "feature_encoding": "5 continuous + 4 one-hot",
     "models": {
       "pooled": {
-        "n_simulations": 100,
+        "n_simulations": 150,
         "n_features": 9,
         "n_outputs": 54756,
-        "n_varying_outputs": 53351,
-        "n_constant_outputs": 1405,
+        "n_varying_outputs": 53352,
+        "n_constant_outputs": 1404,
         "output_scale_floor_minutes": 0.01,
         "standardize_outputs": true,
         "kernel_family": "matern52",
         "target_reduction": "none; exact Gram likelihood identity",
         "prediction_storage": "original training targets; exact posterior identity",
         "stored_target_dtype": "float32",
-        "kernel": "2.28**2 * Matern(length_scale=[2.52, 3.81, 2.85, 6.82, 4.12, 10, 10, 10, 10], nu=2.5) + WhiteKernel(noise_level=0.00932)",
+        "kernel": "1.8**2 * Matern(length_scale=[2.35, 3.66, 2.8, 6.65, 4.22, 10, 10, 10, 10], nu=2.5) + WhiteKernel(noise_level=0.00222)",
         "theta": [
-          1.6489316909406704,
-          0.9238587145890297,
-          1.3383432655948782,
-          1.0463654580841508,
-          1.9197272464607344,
-          1.4161474006223878,
+          1.1702112753953031,
+          0.8563138581509244,
+          1.2987807718375017,
+          1.0292863000525068,
+          1.8945602226968141,
+          1.4397720480042,
           2.302585092994046,
           2.302585092994046,
           2.302585092994046,
           2.302585092994046,
-          -4.676055698894528
+          -6.111927215339547
         ],
         "length_scales": [
-          2.5189917306871172,
-          3.812721602899013,
-          2.8472837170830876,
-          6.819098282424876,
-          4.121212435878284,
+          2.3544657833583633,
+          3.664825683913995,
+          2.799067427376357,
+          6.649623408056864,
+          4.219733810611207,
           10.000000000000002,
           10.000000000000002,
           10.000000000000002,
           10.000000000000002
         ],
-        "amplitude_variance": 5.2014201337229355,
-        "noise_variance_normalized": 0.009315685385970926,
-        "nll_per_varying_output": -32.15447404109631,
+        "amplitude_variance": 3.2226734382124476,
+        "noise_variance_normalized": 0.0022162754543011455,
+        "nll_per_varying_output": -142.68427833090712,
         "selected_optimizer_success": true,
         "optimizer_attempts": [
           {
             "success": true,
-            "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
-            "iterations": 39,
-            "nll_per_output": -32.15447404109631
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "iterations": 32,
+            "nll_per_output": -142.68427833090712
           },
           {
             "success": true,
-            "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
-            "iterations": 43,
-            "nll_per_output": -14.107757613225303
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "iterations": 34,
+            "nll_per_output": -113.92223778290614
           }
         ],
         "parameters_near_bound": [
@@ -1874,21 +1936,21 @@
           8,
           9
         ],
-        "fit_seconds": 15.571508916000312
+        "fit_seconds": 30.56894583295798
       }
     },
-    "fit_seconds": 15.571508916000312
+    "fit_seconds": 30.56894583295798
   },
   "validation": {
     "od": {
-      "n_cases": 20,
-      "weighted_mae_min": 0.09123432532438316,
-      "weighted_rmse_min": 0.17631501447547218,
-      "weighted_bias_min": -0.003283191788447391,
-      "maximum_case_mae_min": 0.1712369428074357,
-      "weighted_95pct_latent_coverage": 0.7900692231254401,
-      "weighted_nrmse": 0.014268962577993725,
-      "maximum_case_scaled_error": 0.022678671425074105,
+      "n_cases": 32,
+      "weighted_mae_min": 0.06681333956024832,
+      "weighted_rmse_min": 0.1454796160833336,
+      "weighted_bias_min": 0.0320567690683195,
+      "maximum_case_mae_min": 0.26562428721630416,
+      "weighted_95pct_latent_coverage": 0.8086808011825676,
+      "weighted_nrmse": 0.010368349644700223,
+      "maximum_case_scaled_error": 0.034738264797424125,
       "limits": {
         "weighted_mae_min": 0.1,
         "weighted_rmse_min": 0.2
@@ -1897,276 +1959,420 @@
         {
           "id": "test_000_stage0",
           "stage": 0,
-          "weighted_mae_min": 0.07416495541901141,
-          "weighted_mse_min2": 0.022957584649799134,
-          "weighted_rmse_min": 0.15151760508204692,
-          "weighted_truth_rms_min": 13.221187759840056,
-          "scaled_error": 0.011460211278618126,
-          "weighted_bias_min": 0.061085156360749716,
-          "weighted_95pct_latent_coverage": 0.8714359647979318,
+          "weighted_mae_min": 0.025557982531379142,
+          "weighted_mse_min2": 0.0014322078689010748,
+          "weighted_rmse_min": 0.037844522310382975,
+          "weighted_truth_rms_min": 14.44911390340847,
+          "scaled_error": 0.00261915869466955,
+          "weighted_bias_min": 0.009454337621858032,
+          "weighted_95pct_latent_coverage": 0.8907860680024695,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_000_stage1",
           "stage": 1,
-          "weighted_mae_min": 0.10259755093025752,
-          "weighted_mse_min2": 0.03483840053154285,
-          "weighted_rmse_min": 0.1866504769121763,
-          "weighted_truth_rms_min": 13.22804915838084,
-          "scaled_error": 0.014110204360249215,
-          "weighted_bias_min": 0.0917090612726062,
-          "weighted_95pct_latent_coverage": 0.6940319348704452,
+          "weighted_mae_min": 0.11840251647516031,
+          "weighted_mse_min2": 0.04132470281189795,
+          "weighted_rmse_min": 0.20328478253892482,
+          "weighted_truth_rms_min": 14.592466225983381,
+          "scaled_error": 0.013930803703143436,
+          "weighted_bias_min": -0.11625490701849506,
+          "weighted_95pct_latent_coverage": 0.4332373497168561,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_000_stage2",
           "stage": 2,
-          "weighted_mae_min": 0.1712369428074357,
-          "weighted_mse_min2": 0.08949934784953534,
-          "weighted_rmse_min": 0.2991644160817515,
-          "weighted_truth_rms_min": 13.191443646517486,
-          "scaled_error": 0.022678671425074105,
-          "weighted_bias_min": 0.16383135261781304,
-          "weighted_95pct_latent_coverage": 0.5754680306120908,
+          "weighted_mae_min": 0.09071521312450986,
+          "weighted_mse_min2": 0.022548392684007858,
+          "weighted_rmse_min": 0.15016122230458787,
+          "weighted_truth_rms_min": 14.598353983087556,
+          "scaled_error": 0.010286174898796963,
+          "weighted_bias_min": -0.08546776488778171,
+          "weighted_95pct_latent_coverage": 0.4988573425700794,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_000_stage3",
           "stage": 3,
-          "weighted_mae_min": 0.05117334678596486,
-          "weighted_mse_min2": 0.006303677037115217,
-          "weighted_rmse_min": 0.07939569910968236,
-          "weighted_truth_rms_min": 13.19101569361219,
-          "scaled_error": 0.0060189223448600775,
-          "weighted_bias_min": 0.04339803697079242,
-          "weighted_95pct_latent_coverage": 0.878388666423944,
+          "weighted_mae_min": 0.04558979876003134,
+          "weighted_mse_min2": 0.005721995410120998,
+          "weighted_rmse_min": 0.07564387225757944,
+          "weighted_truth_rms_min": 14.473740101976519,
+          "scaled_error": 0.005226283719662037,
+          "weighted_bias_min": -0.04069271573724132,
+          "weighted_95pct_latent_coverage": 0.8386714717792236,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_001_stage0",
           "stage": 0,
-          "weighted_mae_min": 0.1440819402093736,
-          "weighted_mse_min2": 0.06869558238889416,
-          "weighted_rmse_min": 0.26209842118733595,
-          "weighted_truth_rms_min": 13.572657204137665,
-          "scaled_error": 0.019310767025592784,
-          "weighted_bias_min": -0.13917759307615787,
-          "weighted_95pct_latent_coverage": 0.699545985320849,
-          "negative_prediction_fraction_weighted": 0.0
+          "weighted_mae_min": 0.03457831045276595,
+          "weighted_mse_min2": 0.0038980330339302926,
+          "weighted_rmse_min": 0.06243422966554719,
+          "weighted_truth_rms_min": 14.330360275387045,
+          "scaled_error": 0.004356780183173791,
+          "weighted_bias_min": 0.028128937737419552,
+          "weighted_95pct_latent_coverage": 0.941731943133479,
+          "negative_prediction_fraction_weighted": 2.285792292788069e-05
         },
         {
           "id": "test_001_stage1",
           "stage": 1,
-          "weighted_mae_min": 0.1518024665680509,
-          "weighted_mse_min2": 0.06100303792218262,
-          "weighted_rmse_min": 0.24698793072169056,
-          "weighted_truth_rms_min": 13.612132110593642,
-          "scaled_error": 0.018144690979708625,
-          "weighted_bias_min": -0.1477607905016526,
-          "weighted_95pct_latent_coverage": 0.4399762676627813,
+          "weighted_mae_min": 0.02807840863338395,
+          "weighted_mse_min2": 0.0020745511231868956,
+          "weighted_rmse_min": 0.045547240566107795,
+          "weighted_truth_rms_min": 14.308010737416197,
+          "scaled_error": 0.003183338439004618,
+          "weighted_bias_min": -0.010875273804787536,
+          "weighted_95pct_latent_coverage": 0.9448795339619891,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_001_stage2",
           "stage": 2,
-          "weighted_mae_min": 0.07243392355726833,
-          "weighted_mse_min2": 0.020959762605086033,
-          "weighted_rmse_min": 0.14477486869303674,
-          "weighted_truth_rms_min": 13.604592694253755,
-          "scaled_error": 0.010641617279302016,
-          "weighted_bias_min": -0.06969182441521532,
-          "weighted_95pct_latent_coverage": 0.9481066558892517,
+          "weighted_mae_min": 0.05977022905863508,
+          "weighted_mse_min2": 0.010437190089044082,
+          "weighted_rmse_min": 0.1021625669658123,
+          "weighted_truth_rms_min": 14.343648678119626,
+          "scaled_error": 0.007122495067914983,
+          "weighted_bias_min": -0.05366206388264553,
+          "weighted_95pct_latent_coverage": 0.8679162180714298,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_001_stage3",
           "stage": 3,
-          "weighted_mae_min": 0.16743753446318696,
-          "weighted_mse_min2": 0.08366948781860144,
-          "weighted_rmse_min": 0.2892567852593979,
-          "weighted_truth_rms_min": 13.606904265784387,
-          "scaled_error": 0.021258089247144663,
-          "weighted_bias_min": -0.1625262110833032,
-          "weighted_95pct_latent_coverage": 0.4608728064077511,
+          "weighted_mae_min": 0.016558548306543474,
+          "weighted_mse_min2": 0.0007200917529551804,
+          "weighted_rmse_min": 0.026834525390906028,
+          "weighted_truth_rms_min": 14.343473743251746,
+          "scaled_error": 0.0018708526171026748,
+          "weighted_bias_min": 0.002542114115660478,
+          "weighted_95pct_latent_coverage": 0.9348570154243511,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_002_stage0",
           "stage": 0,
-          "weighted_mae_min": 0.11691864390350856,
-          "weighted_mse_min2": 0.03968128005239209,
-          "weighted_rmse_min": 0.19920160655073063,
-          "weighted_truth_rms_min": 11.642834227183958,
-          "scaled_error": 0.01710937411490667,
-          "weighted_bias_min": 0.10424459840861183,
-          "weighted_95pct_latent_coverage": 0.7170782490387915,
-          "negative_prediction_fraction_weighted": 7.537442102998445e-05
+          "weighted_mae_min": 0.13739139042487064,
+          "weighted_mse_min2": 0.04817095606691692,
+          "weighted_rmse_min": 0.21947882828855478,
+          "weighted_truth_rms_min": 16.434015296741933,
+          "scaled_error": 0.013355155409406657,
+          "weighted_bias_min": 0.1367902718353577,
+          "weighted_95pct_latent_coverage": 0.35099808198083615,
+          "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_002_stage1",
           "stage": 1,
-          "weighted_mae_min": 0.06786274871040551,
-          "weighted_mse_min2": 0.011303241773921016,
-          "weighted_rmse_min": 0.10631670505579552,
-          "weighted_truth_rms_min": 11.652570665587366,
-          "scaled_error": 0.009123884171736664,
-          "weighted_bias_min": 0.04809172855802242,
-          "weighted_95pct_latent_coverage": 0.9406558447265434,
-          "negative_prediction_fraction_weighted": 4.5653894867807654e-05
+          "weighted_mae_min": 0.09518928058167705,
+          "weighted_mse_min2": 0.023605680406784173,
+          "weighted_rmse_min": 0.1536414019943328,
+          "weighted_truth_rms_min": 16.45617471752505,
+          "scaled_error": 0.00933639832048647,
+          "weighted_bias_min": 0.09269344260867665,
+          "weighted_95pct_latent_coverage": 0.4404816068992632,
+          "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_002_stage2",
           "stage": 2,
-          "weighted_mae_min": 0.08693111006224821,
-          "weighted_mse_min2": 0.025484051530770047,
-          "weighted_rmse_min": 0.1596372498221203,
-          "weighted_truth_rms_min": 11.829068562979586,
-          "scaled_error": 0.013495335577115785,
-          "weighted_bias_min": -0.072210580869338,
-          "weighted_95pct_latent_coverage": 0.9027035338675968,
-          "negative_prediction_fraction_weighted": 7.531247004203072e-05
+          "weighted_mae_min": 0.09191486914514461,
+          "weighted_mse_min2": 0.022137151570858177,
+          "weighted_rmse_min": 0.1487855892580265,
+          "weighted_truth_rms_min": 16.442566918824202,
+          "scaled_error": 0.009048805456749577,
+          "weighted_bias_min": 0.09082399248785253,
+          "weighted_95pct_latent_coverage": 0.40500888917047495,
+          "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_002_stage3",
           "stage": 3,
-          "weighted_mae_min": 0.06736451875846797,
-          "weighted_mse_min2": 0.01303840684989806,
-          "weighted_rmse_min": 0.114185843474128,
-          "weighted_truth_rms_min": 11.820256694192585,
-          "scaled_error": 0.009660183059326342,
-          "weighted_bias_min": -0.05631316321567616,
-          "weighted_95pct_latent_coverage": 0.9370469882270792,
+          "weighted_mae_min": 0.023665054605066363,
+          "weighted_mse_min2": 0.0013557179698609964,
+          "weighted_rmse_min": 0.03682007563627479,
+          "weighted_truth_rms_min": 16.61882602171181,
+          "scaled_error": 0.002215564179333178,
+          "weighted_bias_min": -0.017401203081090416,
+          "weighted_95pct_latent_coverage": 0.8629433010995403,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_003_stage0",
           "stage": 0,
-          "weighted_mae_min": 0.03912243309691191,
-          "weighted_mse_min2": 0.00470759643653733,
-          "weighted_rmse_min": 0.06861192634329202,
-          "weighted_truth_rms_min": 11.66586240833078,
-          "scaled_error": 0.005881427702618466,
-          "weighted_bias_min": -0.011093920616912493,
-          "weighted_95pct_latent_coverage": 0.8619998968752782,
+          "weighted_mae_min": 0.07223597536798836,
+          "weighted_mse_min2": 0.014720833601784437,
+          "weighted_rmse_min": 0.1213294424358096,
+          "weighted_truth_rms_min": 14.04779686278006,
+          "scaled_error": 0.008636901830298712,
+          "weighted_bias_min": 0.06901391302869789,
+          "weighted_95pct_latent_coverage": 0.8943819128718876,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_003_stage1",
           "stage": 1,
-          "weighted_mae_min": 0.06061568077773537,
-          "weighted_mse_min2": 0.01383164863557837,
-          "weighted_rmse_min": 0.1176080296390445,
-          "weighted_truth_rms_min": 11.7059209415179,
-          "scaled_error": 0.010046883985173604,
-          "weighted_bias_min": -0.029589013413108656,
-          "weighted_95pct_latent_coverage": 0.796022130464406,
+          "weighted_mae_min": 0.05621147990441944,
+          "weighted_mse_min2": 0.0101391895779172,
+          "weighted_rmse_min": 0.10069354288094744,
+          "weighted_truth_rms_min": 14.213931747727301,
+          "scaled_error": 0.007084144251434693,
+          "weighted_bias_min": -0.0499105735924065,
+          "weighted_95pct_latent_coverage": 0.9402722194888431,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_003_stage2",
           "stage": 2,
-          "weighted_mae_min": 0.03275199644017675,
-          "weighted_mse_min2": 0.002785233822189947,
-          "weighted_rmse_min": 0.052775314515310534,
-          "weighted_truth_rms_min": 11.647584076926037,
-          "scaled_error": 0.004531009535261384,
-          "weighted_bias_min": 0.0033738124269614986,
-          "weighted_95pct_latent_coverage": 0.9063528895145738,
+          "weighted_mae_min": 0.06914298116588051,
+          "weighted_mse_min2": 0.014216309143946771,
+          "weighted_rmse_min": 0.11923216488828328,
+          "weighted_truth_rms_min": 14.057741684495983,
+          "scaled_error": 0.008481601637322884,
+          "weighted_bias_min": 0.06401172054141271,
+          "weighted_95pct_latent_coverage": 0.8726478226338215,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_003_stage3",
           "stage": 3,
-          "weighted_mae_min": 0.04883448834341564,
-          "weighted_mse_min2": 0.00655378094361035,
-          "weighted_rmse_min": 0.0809554256588794,
-          "weighted_truth_rms_min": 11.634564054166344,
-          "scaled_error": 0.006958182986657693,
-          "weighted_bias_min": 0.030291764744213932,
-          "weighted_95pct_latent_coverage": 0.8367042613186435,
+          "weighted_mae_min": 0.05976843234108962,
+          "weighted_mse_min2": 0.00964147388354889,
+          "weighted_rmse_min": 0.09819100714194193,
+          "weighted_truth_rms_min": 14.053097676718615,
+          "scaled_error": 0.00698714329045135,
+          "weighted_bias_min": 0.056457979106207264,
+          "weighted_95pct_latent_coverage": 0.8541451339897969,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_004_stage0",
           "stage": 0,
-          "weighted_mae_min": 0.09756680083006411,
-          "weighted_mse_min2": 0.02873304730210833,
-          "weighted_rmse_min": 0.1695082514277943,
-          "weighted_truth_rms_min": 11.342017779679107,
-          "scaled_error": 0.014945158323723779,
-          "weighted_bias_min": 0.08213149313523446,
-          "weighted_95pct_latent_coverage": 0.8696741338743157,
+          "weighted_mae_min": 0.018026351732885068,
+          "weighted_mse_min2": 0.0012063488929602586,
+          "weighted_rmse_min": 0.03473253363865439,
+          "weighted_truth_rms_min": 13.731868566409945,
+          "scaled_error": 0.0025293377569615676,
+          "weighted_bias_min": -0.005207456778552344,
+          "weighted_95pct_latent_coverage": 0.9486391677557664,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_004_stage1",
           "stage": 1,
-          "weighted_mae_min": 0.12224259933968502,
-          "weighted_mse_min2": 0.04648792676832776,
-          "weighted_rmse_min": 0.21561059057552753,
-          "weighted_truth_rms_min": 11.629356078651657,
-          "scaled_error": 0.01854020025849325,
-          "weighted_bias_min": -0.10999092254291094,
-          "weighted_95pct_latent_coverage": 0.7082768328606646,
+          "weighted_mae_min": 0.035953209330149546,
+          "weighted_mse_min2": 0.003551279436698609,
+          "weighted_rmse_min": 0.05959261226610736,
+          "weighted_truth_rms_min": 13.702248566350452,
+          "scaled_error": 0.00434911189776932,
+          "weighted_bias_min": 0.01623072995571761,
+          "weighted_95pct_latent_coverage": 0.9198844489952613,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_004_stage2",
           "stage": 2,
-          "weighted_mae_min": 0.062192322344850545,
-          "weighted_mse_min2": 0.01319304046576093,
-          "weighted_rmse_min": 0.11486096145236174,
-          "weighted_truth_rms_min": 11.34262330118554,
-          "scaled_error": 0.010126490001687386,
-          "weighted_bias_min": 0.03832412345791265,
-          "weighted_95pct_latent_coverage": 0.9192759024168016,
+          "weighted_mae_min": 0.025467912509226448,
+          "weighted_mse_min2": 0.0014833758325164814,
+          "weighted_rmse_min": 0.03851461842620905,
+          "weighted_truth_rms_min": 13.726056594338045,
+          "scaled_error": 0.002805949266018341,
+          "weighted_bias_min": -0.011386179325303065,
+          "weighted_95pct_latent_coverage": 0.9286266993203431,
           "negative_prediction_fraction_weighted": 0.0
         },
         {
           "id": "test_004_stage3",
           "stage": 3,
-          "weighted_mae_min": 0.0873545031396446,
-          "weighted_mse_min2": 0.028013551205868074,
-          "weighted_rmse_min": 0.16737249238112,
-          "weighted_truth_rms_min": 11.334540801428146,
-          "scaled_error": 0.014766587840949955,
-          "weighted_bias_min": 0.06620905601240942,
-          "weighted_95pct_latent_coverage": 0.8377674873390637,
+          "weighted_mae_min": 0.025638894335283838,
+          "weighted_mse_min2": 0.0016263372428289243,
+          "weighted_rmse_min": 0.040327871786506715,
+          "weighted_truth_rms_min": 13.732933733901133,
+          "scaled_error": 0.0029365809642664547,
+          "weighted_bias_min": -0.01149477951909451,
+          "weighted_95pct_latent_coverage": 0.9342051692384874,
+          "negative_prediction_fraction_weighted": 0.0
+        },
+        {
+          "id": "test_005_stage0",
+          "stage": 0,
+          "weighted_mae_min": 0.26562428721630416,
+          "weighted_mse_min2": 0.1890527932035661,
+          "weighted_rmse_min": 0.4348020160987827,
+          "weighted_truth_rms_min": 12.51651510616108,
+          "scaled_error": 0.034738264797424125,
+          "weighted_bias_min": 0.2646772553164395,
+          "weighted_95pct_latent_coverage": 0.5780305261499235,
+          "negative_prediction_fraction_weighted": 0.000704425263241124
+        },
+        {
+          "id": "test_005_stage1",
+          "stage": 1,
+          "weighted_mae_min": 0.08706607542239587,
+          "weighted_mse_min2": 0.018829421908493203,
+          "weighted_rmse_min": 0.13722034072430078,
+          "weighted_truth_rms_min": 12.6792227759618,
+          "scaled_error": 0.010822456797939788,
+          "weighted_bias_min": 0.08635082528521075,
+          "weighted_95pct_latent_coverage": 0.9758383377494735,
+          "negative_prediction_fraction_weighted": 0.00022927013909531887
+        },
+        {
+          "id": "test_005_stage2",
+          "stage": 2,
+          "weighted_mae_min": 0.16315999806091314,
+          "weighted_mse_min2": 0.06796675092816093,
+          "weighted_rmse_min": 0.26070433622815126,
+          "weighted_truth_rms_min": 12.51270876932914,
+          "scaled_error": 0.02083516375504428,
+          "weighted_bias_min": 0.16152856164312224,
+          "weighted_95pct_latent_coverage": 0.9060453209544619,
+          "negative_prediction_fraction_weighted": 0.0003804536658429029
+        },
+        {
+          "id": "test_005_stage3",
+          "stage": 3,
+          "weighted_mae_min": 0.21626042291731942,
+          "weighted_mse_min2": 0.12443621496192288,
+          "weighted_rmse_min": 0.3527551770873432,
+          "weighted_truth_rms_min": 12.51383892444293,
+          "scaled_error": 0.02818920550418117,
+          "weighted_bias_min": 0.2153490616552707,
+          "weighted_95pct_latent_coverage": 0.6026427200648974,
+          "negative_prediction_fraction_weighted": 0.0001997102477520803
+        },
+        {
+          "id": "test_006_stage0",
+          "stage": 0,
+          "weighted_mae_min": 0.025942739237693146,
+          "weighted_mse_min2": 0.0017246175975712719,
+          "weighted_rmse_min": 0.041528515475168046,
+          "weighted_truth_rms_min": 11.456099551907528,
+          "scaled_error": 0.003625013494951101,
+          "weighted_bias_min": 0.009133073734250357,
+          "weighted_95pct_latent_coverage": 0.9514264241041368,
+          "negative_prediction_fraction_weighted": 6.672045776648819e-05
+        },
+        {
+          "id": "test_006_stage1",
+          "stage": 1,
+          "weighted_mae_min": 0.02306936895546348,
+          "weighted_mse_min2": 0.001278364638651636,
+          "weighted_rmse_min": 0.035754225465693366,
+          "weighted_truth_rms_min": 11.46214421570272,
+          "scaled_error": 0.0031193313216833704,
+          "weighted_bias_min": 0.014256177718586737,
+          "weighted_95pct_latent_coverage": 0.9368047291755823,
+          "negative_prediction_fraction_weighted": 0.00010869652647623373
+        },
+        {
+          "id": "test_006_stage2",
+          "stage": 2,
+          "weighted_mae_min": 0.04407692559822414,
+          "weighted_mse_min2": 0.00892089847750719,
+          "weighted_rmse_min": 0.09445050808496051,
+          "weighted_truth_rms_min": 11.478100597469549,
+          "scaled_error": 0.00822875764878581,
+          "weighted_bias_min": 0.03641349756311754,
+          "weighted_95pct_latent_coverage": 0.8897936278229341,
+          "negative_prediction_fraction_weighted": 7.988764342352425e-05
+        },
+        {
+          "id": "test_006_stage3",
+          "stage": 3,
+          "weighted_mae_min": 0.06141878325339614,
+          "weighted_mse_min2": 0.01179432416092785,
+          "weighted_rmse_min": 0.10860167660274794,
+          "weighted_truth_rms_min": 11.452395791716038,
+          "scaled_error": 0.009482878393122228,
+          "weighted_bias_min": 0.05394649638858146,
+          "weighted_95pct_latent_coverage": 0.947927003961466,
+          "negative_prediction_fraction_weighted": 0.0002672075045199401
+        },
+        {
+          "id": "test_007_stage0",
+          "stage": 0,
+          "weighted_mae_min": 0.028964372318696086,
+          "weighted_mse_min2": 0.003804370260256715,
+          "weighted_rmse_min": 0.06167957733526321,
+          "weighted_truth_rms_min": 14.611146527184154,
+          "scaled_error": 0.004221405706972267,
+          "weighted_bias_min": -0.021935503798561122,
+          "weighted_95pct_latent_coverage": 0.849125655994359,
+          "negative_prediction_fraction_weighted": 0.0
+        },
+        {
+          "id": "test_007_stage1",
+          "stage": 1,
+          "weighted_mae_min": 0.036275717129165,
+          "weighted_mse_min2": 0.005060830055171809,
+          "weighted_rmse_min": 0.07113951120981792,
+          "weighted_truth_rms_min": 14.466360419536294,
+          "scaled_error": 0.004917581834456896,
+          "weighted_bias_min": 0.028772100461847337,
+          "weighted_95pct_latent_coverage": 0.7582778203523284,
+          "negative_prediction_fraction_weighted": 0.0
+        },
+        {
+          "id": "test_007_stage2",
+          "stage": 2,
+          "weighted_mae_min": 0.029867244350027175,
+          "weighted_mse_min2": 0.0021884728900035295,
+          "weighted_rmse_min": 0.046781116810135366,
+          "weighted_truth_rms_min": 14.483411124160764,
+          "scaled_error": 0.0032299792092552425,
+          "weighted_bias_min": -0.0032638641689641543,
+          "weighted_95pct_latent_coverage": 0.8893934759212199,
+          "negative_prediction_fraction_weighted": 0.0
+        },
+        {
+          "id": "test_007_stage3",
+          "stage": 3,
+          "weighted_mae_min": 0.026444092682257853,
+          "weighted_mse_min2": 0.0021893207812331756,
+          "weighted_rmse_min": 0.04679017825605258,
+          "weighted_truth_rms_min": 14.497386668695833,
+          "scaled_error": 0.0032274905350414967,
+          "weighted_bias_min": 0.016794406975860154,
+          "weighted_95pct_latent_coverage": 0.8893085994871789,
           "negative_prediction_fraction_weighted": 0.0
         }
       ],
       "by_stage": {
         "0": {
-          "n_cases": 5,
-          "weighted_mae_min": 0.0943709546917739,
-          "weighted_rmse_min": 0.18153517060323657,
-          "weighted_bias_min": 0.019437946842305126,
-          "maximum_case_mae_min": 0.1440819402093736,
-          "weighted_95pct_latent_coverage": 0.8039468459814332
+          "n_cases": 8,
+          "weighted_mae_min": 0.07604017616032283,
+          "weighted_rmse_min": 0.18166251695310148,
+          "weighted_bias_min": 0.06125685358711369,
+          "maximum_case_mae_min": 0.26562428721630416,
+          "weighted_95pct_latent_coverage": 0.8006399724991072
         },
         "1": {
-          "n_cases": 5,
-          "weighted_mae_min": 0.10102420926522689,
-          "weighted_rmse_min": 0.1830105219005468,
-          "weighted_bias_min": -0.02950798732540872,
-          "maximum_case_mae_min": 0.1518024665680509,
-          "weighted_95pct_latent_coverage": 0.715792602116968
+          "n_cases": 8,
+          "weighted_mae_min": 0.060030757053976834,
+          "weighted_rmse_min": 0.11503478819405104,
+          "weighted_bias_min": 0.007657815201793747,
+          "maximum_case_mae_min": 0.11840251647516031,
+          "weighted_95pct_latent_coverage": 0.7937095057924497
         },
         "2": {
-          "n_cases": 5,
-          "weighted_mae_min": 0.0851092590423959,
-          "weighted_rmse_min": 0.17431089253018142,
-          "weighted_bias_min": 0.012725376643626773,
-          "maximum_case_mae_min": 0.1712369428074357,
-          "weighted_95pct_latent_coverage": 0.8503814024600629
+          "n_cases": 8,
+          "weighted_mae_min": 0.07176442162657012,
+          "weighted_rmse_min": 0.1368843223382635,
+          "weighted_bias_min": 0.024874737496351322,
+          "maximum_case_mae_min": 0.16315999806091314,
+          "weighted_95pct_latent_coverage": 0.7822861745580956
         },
         "3": {
-          "n_cases": 5,
-          "weighted_mae_min": 0.084432878298136,
-          "weighted_rmse_min": 0.16587881350859315,
-          "weighted_bias_min": -0.01578810331431272,
-          "maximum_case_mae_min": 0.16743753446318696,
-          "weighted_95pct_latent_coverage": 0.7901560419432963
+          "n_cases": 8,
+          "weighted_mae_min": 0.05941800340012351,
+          "weighted_rmse_min": 0.1403056824238593,
+          "weighted_bias_min": 0.034437669988019226,
+          "maximum_case_mae_min": 0.21626042291731942,
+          "weighted_95pct_latent_coverage": 0.8580875518806177
         }
       },
       "weighting": "fixed nominal all-passenger OD collapsed to corridor, reachable off-diagonal",
@@ -2178,12 +2384,12 @@
       "passed": true,
       "checks": {
         "total_benefit_mae": {
-          "value": 890184.1760502179,
+          "value": 811507.0895242691,
           "limit": 1000000.0,
           "passed": true
         },
         "total_benefit_p95_error": {
-          "value": 2052474.1372009274,
+          "value": 2324521.4687623964,
           "limit": 5000000.0,
           "passed": true
         },
@@ -2198,12 +2404,12 @@
           "passed": true
         },
         "maximum_mode_share_error_pp": {
-          "value": 0.19202712969593194,
+          "value": 0.2694511497804919,
           "limit": 1.0,
           "passed": true
         },
         "median_mode_share_error_pp": {
-          "value": 0.02095255498406612,
+          "value": 0.008158617225303977,
           "limit": 0.25,
           "passed": true
         },
@@ -2220,7 +2426,7 @@
       },
       "paired_components": {
         "bike_health": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2233,85 +2439,85 @@
           "passed": null
         },
         "bike_time": {
-          "n": 15,
-          "mean_reference": 29144.39670463403,
-          "mean_absolute_error": 5.30682311852773,
-          "rmse": 8.433796028019348,
-          "nrmse": 0.0001391170620432533,
+          "n": 24,
+          "mean_reference": 21334.37552884966,
+          "mean_absolute_error": 1.0144986758629482,
+          "rmse": 1.712344367208919,
+          "nrmse": 3.317064869692102e-05,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 29144.39670463403,
+          "mean_absolute_reference": 21334.37552884966,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "car_acc": {
-          "n": 15,
-          "mean_reference": 76326.44973175724,
-          "mean_absolute_error": 149742.66690922977,
-          "rmse": 186584.18454841347,
-          "nrmse": 0.48620028793161596,
+          "n": 24,
+          "mean_reference": 71186.59819646429,
+          "mean_absolute_error": 139388.15080895027,
+          "rmse": 181095.43819731506,
+          "nrmse": 0.35391279435806317,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 77020.54943963885,
+          "mean_absolute_reference": 106682.16446261604,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "car_air": {
-          "n": 15,
-          "mean_reference": 16836.849828282,
-          "mean_absolute_error": 33031.731522922215,
-          "rmse": 41158.601069677534,
-          "nrmse": 0.4862002879316165,
+          "n": 24,
+          "mean_reference": 15703.050093805106,
+          "mean_absolute_error": 30747.629049432308,
+          "rmse": 39947.838635635155,
+          "nrmse": 0.3539127943580594,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 16989.96126722048,
+          "mean_absolute_reference": 23533.016257479787,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "car_co2": {
-          "n": 15,
-          "mean_reference": 78139.94252327879,
-          "mean_absolute_error": 153300.50626869797,
-          "rmse": 191017.36694954298,
-          "nrmse": 0.48620028793160674,
+          "n": 24,
+          "mean_reference": 72877.96970838743,
+          "mean_absolute_error": 142699.97007480948,
+          "rmse": 185398.20968614565,
+          "nrmse": 0.35391279435804474,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 78850.53382511338,
+          "mean_absolute_reference": 109216.89962870318,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "car_noise": {
-          "n": 15,
-          "mean_reference": 13473.096801364794,
-          "mean_absolute_error": 26432.48118644133,
-          "rmse": 32935.722660482345,
-          "nrmse": 0.4862002879316003,
+          "n": 24,
+          "mean_reference": 12565.813447781373,
+          "mean_absolute_error": 24604.70853042781,
+          "rmse": 31966.85261390905,
+          "nrmse": 0.3539127943580695,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 13595.61884433863,
+          "mean_absolute_reference": 18831.46843375095,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "car_time": {
-          "n": 15,
-          "mean_reference": -210153.52649819056,
-          "mean_absolute_error": 1252332.4290288924,
-          "rmse": 1586407.1016165,
-          "nrmse": 0.4276838433375902,
+          "n": 24,
+          "mean_reference": -137201.42923759422,
+          "mean_absolute_error": 1147336.6727327805,
+          "rmse": 1485249.7155849163,
+          "nrmse": 0.3803725262603236,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 648635.942388757,
+          "mean_absolute_reference": 667514.7922687033,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "construction_co2": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2324,7 +2530,7 @@
           "passed": null
         },
         "external_crowding": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2337,7 +2543,7 @@
           "passed": null
         },
         "external_delay": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2350,7 +2556,7 @@
           "passed": null
         },
         "external_time": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2363,7 +2569,7 @@
           "passed": null
         },
         "investment": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2376,20 +2582,20 @@
           "passed": null
         },
         "operation": {
-          "n": 15,
-          "mean_reference": -243600.0,
+          "n": 24,
+          "mean_reference": -192986.66666666666,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
           "nrmse": 0.0,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 243600.0,
+          "mean_absolute_reference": 192986.66666666666,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "pt_acc": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2402,20 +2608,20 @@
           "passed": null
         },
         "pt_access": {
-          "n": 15,
-          "mean_reference": 407762.7213175217,
-          "mean_absolute_error": 182.1858942826589,
-          "rmse": 230.0969585802371,
-          "nrmse": 0.0005403701296082913,
+          "n": 24,
+          "mean_reference": 378166.0510613471,
+          "mean_absolute_error": 239.77876308063665,
+          "rmse": 355.72167601869484,
+          "nrmse": 0.0008969548813626014,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 407762.7213175217,
+          "mean_absolute_reference": 378166.0510613471,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "pt_air": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2428,7 +2634,7 @@
           "passed": null
         },
         "pt_co2": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2441,7 +2647,7 @@
           "passed": null
         },
         "pt_crowding": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2454,20 +2660,20 @@
           "passed": null
         },
         "pt_egress": {
-          "n": 15,
-          "mean_reference": 436324.9298201402,
-          "mean_absolute_error": 331.7151690165202,
-          "rmse": 487.2920389789039,
-          "nrmse": 0.0010547434149291112,
+          "n": 24,
+          "mean_reference": 451682.0641743764,
+          "mean_absolute_error": 415.2642093623678,
+          "rmse": 710.5294018942394,
+          "nrmse": 0.0014806541033179535,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 436324.9298201402,
+          "mean_absolute_reference": 451682.0641743764,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "pt_noise": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2480,7 +2686,7 @@
           "passed": null
         },
         "pt_socioeconomic": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2493,7 +2699,7 @@
           "passed": null
         },
         "pt_time": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2506,7 +2712,7 @@
           "passed": null
         },
         "pt_transfer_walk": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2519,33 +2725,33 @@
           "passed": null
         },
         "pt_waiting": {
-          "n": 15,
-          "mean_reference": 12393.922244391839,
-          "mean_absolute_error": 2.5670048316319782,
-          "rmse": 4.3239823576220555,
-          "nrmse": 0.00019561720140821038,
+          "n": 24,
+          "mean_reference": 12317.203169373175,
+          "mean_absolute_error": 1.148702446371317,
+          "rmse": 1.9300153850586892,
+          "nrmse": 8.780308407242795e-05,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 12393.922244391839,
+          "mean_absolute_reference": 12317.203169373175,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "total": {
-          "n": 15,
-          "mean_reference": 616648.7824736277,
-          "mean_absolute_error": 890184.1760502179,
-          "rmse": 1135444.074186974,
-          "nrmse": 0.31833768975994575,
+          "n": 24,
+          "mean_reference": 705645.0294763247,
+          "mean_absolute_error": 811507.0895242691,
+          "rmse": 1049352.518024008,
+          "nrmse": 0.29713190616802065,
           "median_absolute_relative_error": null,
           "max_absolute_relative_error": null,
           "material": false,
-          "mean_absolute_reference": 927242.4771998724,
+          "mean_absolute_reference": 1003121.027298212,
           "error_limit_chf_per_year": 1000000.0,
           "passed": null
         },
         "upfront": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2558,7 +2764,7 @@
           "passed": null
         },
         "walk_health": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2571,7 +2777,7 @@
           "passed": null
         },
         "walk_time": {
-          "n": 15,
+          "n": 24,
           "mean_reference": 0.0,
           "mean_absolute_error": 0.0,
           "rmse": 0.0,
@@ -2587,52 +2793,52 @@
       "metrics": {
         "0": {
           "avg_tt_min": {
-            "n": 5,
-            "mean_reference": 14.668441187910204,
-            "mean_absolute_error": 0.010680780693914472,
-            "rmse": 0.012582798166201063,
-            "nrmse": 0.017084652072488854,
-            "median_absolute_relative_error": 0.0006045723046994166,
-            "max_absolute_relative_error": 0.0015635349246033079
+            "n": 8,
+            "mean_reference": 14.737937270929113,
+            "mean_absolute_error": 0.009065163916751384,
+            "rmse": 0.013665204073071613,
+            "nrmse": 0.013060891081920708,
+            "median_absolute_relative_error": 0.0004025552159776911,
+            "max_absolute_relative_error": 0.002289342643031352
           },
           "bike_share": {
-            "n": 5,
-            "mean_reference": 0.14004522621786666,
-            "mean_absolute_error": 0.0001713261123123644,
-            "rmse": 0.00019562367458364388,
-            "nrmse": 0.002918718525011873,
-            "median_absolute_relative_error": 0.001128302469296018,
-            "max_absolute_relative_error": 0.002839449480123616
+            "n": 8,
+            "mean_reference": 0.14447563996360235,
+            "mean_absolute_error": 0.00014528863915153935,
+            "rmse": 0.0002524504925262496,
+            "nrmse": 0.0020606952094426516,
+            "median_absolute_relative_error": 0.0005055354349943821,
+            "max_absolute_relative_error": 0.003214226379478928
           },
           "car_share": {
-            "n": 5,
-            "mean_reference": 0.4466992675558089,
-            "mean_absolute_error": 0.0009299289848309633,
-            "rmse": 0.0010684264700854158,
-            "nrmse": 0.02869952237576055,
-            "median_absolute_relative_error": 0.0018238397950825892,
-            "max_absolute_relative_error": 0.004104568201054346
+            "n": 8,
+            "mean_reference": 0.434650338356364,
+            "mean_absolute_error": 0.0006998610834625593,
+            "rmse": 0.001103793813140179,
+            "nrmse": 0.013925160315860465,
+            "median_absolute_relative_error": 0.0010342376022247643,
+            "max_absolute_relative_error": 0.006957080511374731
           },
           "co2_tonnes": {
-            "n": 5,
-            "mean_reference": 196512.0295820289,
-            "mean_absolute_error": 406.8839502786577,
-            "rmse": 476.6164740478995,
-            "nrmse": 0.009977273147906396,
-            "median_absolute_relative_error": 0.0017965432390197817,
-            "max_absolute_relative_error": 0.004056585354457376
+            "n": 8,
+            "mean_reference": 191051.79660229478,
+            "mean_absolute_error": 326.48187100069117,
+            "rmse": 528.6032497145247,
+            "nrmse": 0.01812841395670211,
+            "median_absolute_relative_error": 0.0010207392042461425,
+            "max_absolute_relative_error": 0.006864316541148888
           },
           "pt_share": {
-            "n": 5,
-            "mean_reference": 0.3475105979789933,
-            "mean_absolute_error": 0.0007407554639330294,
-            "rmse": 0.0008531844641568294,
-            "nrmse": 0.025554324057619066,
-            "median_absolute_relative_error": 0.0017654175776912584,
-            "max_absolute_relative_error": 0.004531771391422023
+            "n": 8,
+            "mean_reference": 0.35516469789191196,
+            "mean_absolute_error": 0.000544751060539396,
+            "rmse": 0.0008412504538310963,
+            "nrmse": 0.01190913208652775,
+            "median_absolute_relative_error": 0.0009972729348373928,
+            "max_absolute_relative_error": 0.005699283508956699
           },
           "section_modeled_peak": {
-            "n": 5,
+            "n": 8,
             "mean_reference": 0.0,
             "mean_absolute_error": 0.0,
             "rmse": 0.0,
@@ -2641,72 +2847,72 @@
             "max_absolute_relative_error": 0.0
           },
           "total_cost": {
-            "n": 5,
-            "mean_reference": 4408346625.28821,
-            "mean_absolute_error": 1888244.9795412063,
-            "rmse": 2242250.406171164,
-            "nrmse": 0.0021956378936706282,
-            "median_absolute_relative_error": 0.00039095149848955926,
-            "max_absolute_relative_error": 0.0008976954253002221
+            "n": 8,
+            "mean_reference": 4432053566.350441,
+            "mean_absolute_error": 1528366.1530541778,
+            "rmse": 2369544.8400640287,
+            "nrmse": 0.002570037585938704,
+            "median_absolute_relative_error": 0.00019759050347317812,
+            "max_absolute_relative_error": 0.0011771634439866694
           },
           "walk_share": {
-            "n": 5,
-            "mean_reference": 0.06574490824733104,
-            "mean_absolute_error": 1.7847408585576485e-05,
-            "rmse": 2.068685784402533e-05,
-            "nrmse": 0.0016292115581071625,
-            "median_absolute_relative_error": 0.0002784437629548095,
-            "max_absolute_relative_error": 0.0004903155267200037
+            "n": 8,
+            "mean_reference": 0.06570932378812165,
+            "mean_absolute_error": 1.083487909099394e-05,
+            "rmse": 1.5900945952713262e-05,
+            "nrmse": 0.0008185155680575617,
+            "median_absolute_relative_error": 7.866246050755486e-05,
+            "max_absolute_relative_error": 0.0005401626437866848
           }
         },
         "1": {
           "avg_tt_min": {
-            "n": 5,
-            "mean_reference": 14.673089233519141,
-            "mean_absolute_error": 0.00983831428511337,
-            "rmse": 0.011326756463709424,
-            "nrmse": 0.015438816303024492,
-            "median_absolute_relative_error": 0.0006335840944353134,
-            "max_absolute_relative_error": 0.0013184210866236826
+            "n": 8,
+            "mean_reference": 14.740092101372266,
+            "mean_absolute_error": 0.005286423404340157,
+            "rmse": 0.007066504543672246,
+            "nrmse": 0.006749484284605548,
+            "median_absolute_relative_error": 0.00021249768296302622,
+            "max_absolute_relative_error": 0.0009078720925199486
           },
           "bike_share": {
-            "n": 5,
-            "mean_reference": 0.1400796517282303,
-            "mean_absolute_error": 0.00014385482528051773,
-            "rmse": 0.00016464688980474685,
-            "nrmse": 0.002456318501930596,
-            "median_absolute_relative_error": 0.0010300694056499388,
-            "max_absolute_relative_error": 0.0022871770932555123
+            "n": 8,
+            "mean_reference": 0.1444913811829987,
+            "mean_absolute_error": 9.20935978722618e-05,
+            "rmse": 0.0001261991219376797,
+            "nrmse": 0.0010305156062270678,
+            "median_absolute_relative_error": 0.0005297952856316115,
+            "max_absolute_relative_error": 0.0017213368899023059
           },
           "car_share": {
-            "n": 5,
-            "mean_reference": 0.44625224578935196,
-            "mean_absolute_error": 0.0007955896825993403,
-            "rmse": 0.0009083698926865151,
-            "nrmse": 0.02426709297775398,
-            "median_absolute_relative_error": 0.0018357570990297713,
-            "max_absolute_relative_error": 0.0031045354368494957
+            "n": 8,
+            "mean_reference": 0.4342942284451865,
+            "mean_absolute_error": 0.0004939141393932936,
+            "rmse": 0.0006537586464678129,
+            "nrmse": 0.00824200641677094,
+            "median_absolute_relative_error": 0.0008248730595241827,
+            "max_absolute_relative_error": 0.0027167832366230614
           },
           "co2_tonnes": {
-            "n": 5,
-            "mean_reference": 196329.06771838194,
-            "mean_absolute_error": 355.3973535526835,
-            "rmse": 413.3395058243227,
-            "nrmse": 0.008631148776818379,
-            "median_absolute_relative_error": 0.001810185038768652,
-            "max_absolute_relative_error": 0.0030682435234527443
+            "n": 8,
+            "mean_reference": 190893.86299042427,
+            "mean_absolute_error": 220.63907144703626,
+            "rmse": 292.7081868328735,
+            "nrmse": 0.010063373160838182,
+            "median_absolute_relative_error": 0.0008140957764899323,
+            "max_absolute_relative_error": 0.0026813144024837752
           },
           "pt_share": {
-            "n": 5,
-            "mean_reference": 0.34791868245397317,
-            "mean_absolute_error": 0.0006351993198052686,
-            "rmse": 0.0007252164566738693,
-            "nrmse": 0.0218563835162364,
-            "median_absolute_relative_error": 0.001802668131124894,
-            "max_absolute_relative_error": 0.003360866916812307
+            "n": 8,
+            "mean_reference": 0.3555037140218205,
+            "mean_absolute_error": 0.00039313087423083204,
+            "rmse": 0.0005191039868615371,
+            "nrmse": 0.007346901072818926,
+            "median_absolute_relative_error": 0.000844189456782577,
+            "max_absolute_relative_error": 0.0028768489155766588
           },
           "section_modeled_peak": {
-            "n": 5,
+            "n": 8,
             "mean_reference": 0.0,
             "mean_absolute_error": 0.0,
             "rmse": 0.0,
@@ -2715,72 +2921,72 @@
             "max_absolute_relative_error": 0.0
           },
           "total_cost": {
-            "n": 5,
-            "mean_reference": 4409260830.124743,
-            "mean_absolute_error": 1724002.5533744812,
-            "rmse": 2008462.5451062347,
-            "nrmse": 0.001967797817213553,
-            "median_absolute_relative_error": 0.00042544183421563655,
-            "max_absolute_relative_error": 0.0007262498735767415
+            "n": 8,
+            "mean_reference": 4432626110.028538,
+            "mean_absolute_error": 936974.4848329425,
+            "rmse": 1252277.1248714272,
+            "nrmse": 0.0013549725360855898,
+            "median_absolute_relative_error": 0.00014190077873235926,
+            "max_absolute_relative_error": 0.0005000286841463319
           },
           "walk_share": {
-            "n": 5,
-            "mean_reference": 0.06574942002844461,
-            "mean_absolute_error": 1.6691537519084032e-05,
-            "rmse": 1.995175008705577e-05,
-            "nrmse": 0.001571489564228698,
-            "median_absolute_relative_error": 0.00024221121169884022,
-            "max_absolute_relative_error": 0.00045425853573069925
+            "n": 8,
+            "mean_reference": 0.06571067634999431,
+            "mean_absolute_error": 8.68966729023965e-06,
+            "rmse": 1.1655090583660853e-05,
+            "nrmse": 0.0006003075880432313,
+            "median_absolute_relative_error": 8.786576813748747e-05,
+            "max_absolute_relative_error": 0.0003134969551645413
           }
         },
         "2": {
           "avg_tt_min": {
-            "n": 5,
-            "mean_reference": 14.668125484608618,
-            "mean_absolute_error": 0.008449641367371896,
-            "rmse": 0.009958745275101008,
-            "nrmse": 0.0135787565842013,
-            "median_absolute_relative_error": 0.0005925753272473472,
-            "max_absolute_relative_error": 0.001041753032907966
+            "n": 8,
+            "mean_reference": 14.737472404494813,
+            "mean_absolute_error": 0.007282836879460408,
+            "rmse": 0.01025416095346559,
+            "nrmse": 0.009775772023122645,
+            "median_absolute_relative_error": 0.00036588510717324726,
+            "max_absolute_relative_error": 0.001692120684661435
           },
           "bike_share": {
-            "n": 5,
-            "mean_reference": 0.1400147847154259,
-            "mean_absolute_error": 0.0001414213193572489,
-            "rmse": 0.00016719512580100611,
-            "nrmse": 0.002495391613796501,
-            "median_absolute_relative_error": 0.0010022872017716768,
-            "max_absolute_relative_error": 0.0025546374572302916
+            "n": 8,
+            "mean_reference": 0.14442010124782811,
+            "mean_absolute_error": 0.0001313118188556086,
+            "rmse": 0.00018548891210033388,
+            "nrmse": 0.001514150866533726,
+            "median_absolute_relative_error": 0.0007893905283651455,
+            "max_absolute_relative_error": 0.002165325065765911
           },
           "car_share": {
-            "n": 5,
-            "mean_reference": 0.44638143653510476,
-            "mean_absolute_error": 0.000792104679962613,
-            "rmse": 0.0009485910528045323,
-            "nrmse": 0.025506523530492185,
-            "median_absolute_relative_error": 0.0017434308142212222,
-            "max_absolute_relative_error": 0.0037808836978214157
+            "n": 8,
+            "mean_reference": 0.43439636716155205,
+            "mean_absolute_error": 0.0006398998547423457,
+            "rmse": 0.0008448637386520631,
+            "nrmse": 0.010682828712806578,
+            "median_absolute_relative_error": 0.0012734827173074455,
+            "max_absolute_relative_error": 0.004742706551945256
           },
           "co2_tonnes": {
-            "n": 5,
-            "mean_reference": 196386.36466487186,
-            "mean_absolute_error": 352.3636178109853,
-            "rmse": 434.19335204175417,
-            "nrmse": 0.009018226335688277,
-            "median_absolute_relative_error": 0.0017172732999579169,
-            "max_absolute_relative_error": 0.00373630317775177
+            "n": 8,
+            "mean_reference": 190944.07298817844,
+            "mean_absolute_error": 290.11617737148117,
+            "rmse": 395.42147957989323,
+            "nrmse": 0.013576505682031358,
+            "median_absolute_relative_error": 0.0012567158965207095,
+            "max_absolute_relative_error": 0.004679448018836319
           },
           "pt_share": {
-            "n": 5,
-            "mean_reference": 0.3478635744678384,
-            "mean_absolute_error": 0.0006355923542090136,
-            "rmse": 0.0007633427986548872,
-            "nrmse": 0.02287369827784224,
-            "median_absolute_relative_error": 0.0017716581389814782,
-            "max_absolute_relative_error": 0.0038013564912435147
+            "n": 8,
+            "mean_reference": 0.35548234525357403,
+            "mean_absolute_error": 0.0004985008505493105,
+            "rmse": 0.0006509833389884988,
+            "nrmse": 0.009238999629011235,
+            "median_absolute_relative_error": 0.001289963651381938,
+            "max_absolute_relative_error": 0.003900155883845256
           },
           "section_modeled_peak": {
-            "n": 5,
+            "n": 8,
             "mean_reference": 0.0,
             "mean_absolute_error": 0.0,
             "rmse": 0.0,
@@ -2789,72 +2995,72 @@
             "max_absolute_relative_error": 0.0
           },
           "total_cost": {
-            "n": 5,
-            "mean_reference": 4408029669.300039,
-            "mean_absolute_error": 1595353.1193051338,
-            "rmse": 1937319.7398026146,
-            "nrmse": 0.0019008504957121948,
-            "median_absolute_relative_error": 0.00035856226444080046,
-            "max_absolute_relative_error": 0.0006986536037991244
+            "n": 8,
+            "mean_reference": 4431582240.013239,
+            "mean_absolute_error": 1330275.2076111436,
+            "rmse": 1789473.4694841455,
+            "nrmse": 0.0019414463347571357,
+            "median_absolute_relative_error": 0.000251274555132082,
+            "max_absolute_relative_error": 0.0008295986919085562
           },
           "walk_share": {
-            "n": 5,
-            "mean_reference": 0.06574020428163099,
-            "mean_absolute_error": 1.5091006396374117e-05,
-            "rmse": 1.910160006549149e-05,
-            "nrmse": 0.0015048836774899878,
-            "median_absolute_relative_error": 0.00017948688946923857,
-            "max_absolute_relative_error": 0.000484544828462884
+            "n": 8,
+            "mean_reference": 0.06570118633704579,
+            "mean_absolute_error": 1.0386527745022411e-05,
+            "rmse": 1.2862537034360968e-05,
+            "nrmse": 0.000662190707847745,
+            "median_absolute_relative_error": 0.00015633012120800732,
+            "max_absolute_relative_error": 0.0003462755341665666
           }
         },
         "3": {
           "avg_tt_min": {
-            "n": 5,
-            "mean_reference": 14.667698504595577,
-            "mean_absolute_error": 0.008001108678928403,
-            "rmse": 0.010121131381349013,
-            "nrmse": 0.01380057188682728,
-            "median_absolute_relative_error": 0.00037260624660879875,
-            "max_absolute_relative_error": 0.0012857394817684432
+            "n": 8,
+            "mean_reference": 14.737859836827397,
+            "mean_absolute_error": 0.007269694967344753,
+            "rmse": 0.01100708485929027,
+            "nrmse": 0.010502289079300247,
+            "median_absolute_relative_error": 0.0003452705051819999,
+            "max_absolute_relative_error": 0.0019474252025760124
           },
           "bike_share": {
-            "n": 5,
-            "mean_reference": 0.1400069435934391,
-            "mean_absolute_error": 0.00013272254968426655,
-            "rmse": 0.0001652118954072222,
-            "nrmse": 0.00246604998278665,
-            "median_absolute_relative_error": 0.0008628340091996147,
-            "max_absolute_relative_error": 0.0025997557476624233
+            "n": 8,
+            "mean_reference": 0.14441331067127483,
+            "mean_absolute_error": 0.00011540807979181812,
+            "rmse": 0.00020337331353411267,
+            "nrmse": 0.001662639090123632,
+            "median_absolute_relative_error": 0.0004504273863186316,
+            "max_absolute_relative_error": 0.002680672910139956
           },
           "car_share": {
-            "n": 5,
-            "mean_reference": 0.4463799311898752,
-            "mean_absolute_error": 0.000674761287025949,
-            "rmse": 0.000846672894825624,
-            "nrmse": 0.022741687791118907,
-            "median_absolute_relative_error": 0.0014045192145463645,
-            "max_absolute_relative_error": 0.00341540407468255
+            "n": 8,
+            "mean_reference": 0.4343360355981642,
+            "mean_absolute_error": 0.0005532398577687489,
+            "rmse": 0.0008579610374289601,
+            "nrmse": 0.010841231311178078,
+            "median_absolute_relative_error": 0.0007782320509403841,
+            "max_absolute_relative_error": 0.005763772736418323
           },
           "co2_tonnes": {
-            "n": 5,
-            "mean_reference": 196386.62371419836,
-            "mean_absolute_error": 295.51129675390547,
-            "rmse": 379.3280165911906,
-            "nrmse": 0.007875101148485837,
-            "median_absolute_relative_error": 0.0013850180676088961,
-            "max_absolute_relative_error": 0.0033754713762930216
+            "n": 8,
+            "mean_reference": 190912.6490997625,
+            "mean_absolute_error": 250.84401044238984,
+            "rmse": 408.8261908798941,
+            "nrmse": 0.01427725786601372,
+            "median_absolute_relative_error": 0.0007682716256561821,
+            "max_absolute_relative_error": 0.005686882924271468
           },
           "pt_share": {
-            "n": 5,
-            "mean_reference": 0.3478743704515594,
-            "mean_absolute_error": 0.0005279349227755636,
-            "rmse": 0.0006640306613170836,
-            "nrmse": 0.019940714891796968,
-            "median_absolute_relative_error": 0.0013243195211433065,
-            "max_absolute_relative_error": 0.0036614981676865725
+            "n": 8,
+            "mean_reference": 0.35554933136928296,
+            "mean_absolute_error": 0.000430385409634762,
+            "rmse": 0.0006469199895123086,
+            "nrmse": 0.009044857110967924,
+            "median_absolute_relative_error": 0.0008160832274327632,
+            "max_absolute_relative_error": 0.004702139011790234
           },
           "section_modeled_peak": {
-            "n": 5,
+            "n": 8,
             "mean_reference": 0.0,
             "mean_absolute_error": 0.0,
             "rmse": 0.0,
@@ -2863,31 +3069,31 @@
             "max_absolute_relative_error": 0.0
           },
           "total_cost": {
-            "n": 5,
-            "mean_reference": 4408172417.25818,
-            "mean_absolute_error": 1440673.3291150094,
-            "rmse": 1870522.4867471617,
-            "nrmse": 0.0018357525557684586,
-            "median_absolute_relative_error": 0.0002760059801511901,
-            "max_absolute_relative_error": 0.0007798684882686824
+            "n": 8,
+            "mean_reference": 4431898475.94502,
+            "mean_absolute_error": 1171581.812043488,
+            "rmse": 1836455.614027494,
+            "nrmse": 0.0019919029004797553,
+            "median_absolute_relative_error": 0.00016093435579790535,
+            "max_absolute_relative_error": 0.0009848833853229489
           },
           "walk_share": {
-            "n": 5,
-            "mean_reference": 0.06573875476512625,
-            "mean_absolute_error": 1.4103814566131245e-05,
-            "rmse": 1.883532681363247e-05,
-            "nrmse": 0.0014841370019398625,
-            "median_absolute_relative_error": 0.000125058966255785,
-            "max_absolute_relative_error": 0.0005211605404706609
+            "n": 8,
+            "mean_reference": 0.06570132236127799,
+            "mean_absolute_error": 7.446368342245088e-06,
+            "rmse": 1.079507957706525e-05,
+            "nrmse": 0.0005551640698240536,
+            "median_absolute_relative_error": 7.922676291154284e-05,
+            "max_absolute_relative_error": 0.0004651313911457696
           }
         }
       },
       "appraisal_welfare_version": "matched_zone_od_sections_external_component_vot_v4",
       "reference": "Independent heldout MSA OD delays; identical native postprocessing; no new MSA.",
       "scope": "Paired annual baseline/project matched benefits and physical indicators, not full-future NPV.",
-      "n_holdouts_per_stage": 5,
-      "n_independent_physical_futures": 5,
-      "surrogate_fingerprint": "38794950c97d91107f48",
+      "n_holdouts_per_stage": 8,
+      "n_independent_physical_futures": 8,
+      "surrogate_fingerprint": "4a9974cc23a8ff96077e",
       "component_rule": "Material mean benefit >= CHF5m/year: MAE <= max(10%, CHF1m/year).",
       "current_parameters": {
         "N_YEARS": 40,
@@ -2950,1236 +3156,24 @@
         "MIN_STRATEGIC_PKM_DISTANCE": 0.0,
         "C_INV_STAGE1": 12990000,
         "CAPACITY_INCREASE_STAGE1": 0.0,
-        "C_INV_STAGE2": 5280000,
+        "C_INV_STAGE2": 1484000,
         "CAPACITY_INCREASE_STAGE2": 0.0,
         "CAPACITY_INCREASE_COMBINED": 0.0
       }
     },
     "passed": true
   },
-  "artifact_sha256": "4c71ddeceffeacc2aa0f7c84276dde37a7b429f53c76f3ed9542af5cf8212613",
-  "validation_data_sha256": "bbdcac5b43c20b653a757952b75e25c0b870a5c67ba123f6a07fbf9da9d0dff4",
+  "artifact_sha256": "6b5fbdaa3ecd22a9c34161d3eb2239967a2be176d6e738cfb42acf30dd2ef8a7",
+  "validation_data_sha256": "10db8eae93b562a2ca51ebda39ef1a172182171af693a215ad922ceffbc447ef",
   "validation_passed": true,
   "validation_status": "passed",
-  "runtime_seconds": 3010.0926797079956,
+  "runtime_seconds": 8054.013085792016,
   "response_table": {
     "file": "response_table.npz",
     "schema": "transport_response_v1",
-    "fingerprint": "fde75a5bdda9f74bf54a",
-    "sha256": "9f50afd071942e93620f7fef3eb52948c1f3bf01f1a3eed2f46fa2770a3eff00",
+    "fingerprint": "bfff729ed4b41001ba63",
+    "sha256": "288ef3dfa760e8564e6251aab78acb03505d20e58498a23ca2512b779763d626",
     "n_conditions": 432,
-    "preparation_seconds": 201.58848658303032
-  },
-  "compatibility": {
-    "trained_portable_model_inputs": {
-      "identity_version": 3,
-      "corridor": {
-        "mode": "zones",
-        "municipalities": [
-          "Dübendorf",
-          "Egg",
-          "Fällanden",
-          "Küsnacht (ZH)",
-          "Maur",
-          "Zollikon",
-          "Zumikon",
-          "Zürich"
-        ],
-        "zone_ids": [
-          "15401011",
-          "15401012",
-          "16001001",
-          "16001002",
-          "16001003",
-          "16001004",
-          "16101004",
-          "16101006",
-          "16101007",
-          "16101008",
-          "16101009",
-          "19101001",
-          "19101002",
-          "19101003",
-          "19101004",
-          "19101005",
-          "19101006",
-          "19101007",
-          "19101008",
-          "19101009",
-          "19101010",
-          "19101011",
-          "19101012",
-          "19101013",
-          "19101014",
-          "19101015",
-          "19101016",
-          "19101017",
-          "19101018",
-          "19101019",
-          "19101020",
-          "19101021",
-          "19101022",
-          "19101023",
-          "19101024",
-          "19101025",
-          "19201001",
-          "19201002",
-          "19201003",
-          "19201004",
-          "19201005",
-          "19301001",
-          "19301002",
-          "19301003",
-          "19301004",
-          "19301005",
-          "19301006",
-          "19301007",
-          "19501001",
-          "19501002",
-          "19501003",
-          "19501004",
-          "19501005",
-          "19501006",
-          "19501008",
-          "26101165",
-          "26101169",
-          "26101171",
-          "26101173",
-          "26101174",
-          "26101180",
-          "26101181",
-          "26101183",
-          "26101185",
-          "26101187",
-          "26101189",
-          "26101190",
-          "26101194",
-          "26101195",
-          "26101198",
-          "26101199",
-          "26101201",
-          "26101202",
-          "26101203",
-          "26101204",
-          "26101209",
-          "26101210",
-          "26101215",
-          "26101216",
-          "26101218",
-          "26101220",
-          "26101221",
-          "26101222",
-          "26101225",
-          "26101227",
-          "26101228",
-          "26101229",
-          "26101231",
-          "26101234",
-          "26101235",
-          "26101236",
-          "26101242",
-          "26101243",
-          "26101245",
-          "26101248",
-          "26101251",
-          "26101252",
-          "26101255",
-          "26101259",
-          "26101262",
-          "26101263",
-          "26101264",
-          "26101265",
-          "26101267",
-          "26101272",
-          "26101273",
-          "26101274",
-          "26101275",
-          "26101278",
-          "26101281",
-          "26101282",
-          "26101283",
-          "26101285",
-          "26101287",
-          "26101288",
-          "26101289",
-          "26101290",
-          "26101294",
-          "26101295",
-          "26101296",
-          "26101300",
-          "26101301",
-          "26101303",
-          "26101304",
-          "26101305"
-        ]
-      },
-      "stages": {
-        "0": {
-          "section_time_saving_min": 0.0,
-          "ebike_share": 0.25,
-          "EBIKE_SPEED_MULTIPLIER": 1.5
-        },
-        "1": {
-          "section_time_saving_min": 0.0,
-          "ebike_share": 0.25,
-          "EBIKE_SPEED_MULTIPLIER": 1.5,
-          "mobility_hubs": [
-            {
-              "zones": [
-                "15401012"
-              ],
-              "stops_per_zone": 8,
-              "effects": {
-                "access_time_reduction_pct": 40.5,
-                "transfer_time_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 40.5
-              }
-            }
-          ],
-          "railway_expansions": [
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Zollikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Zumikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Zumikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Egg"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Egg"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Fällanden"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 0.0,
-                "speed_increase_pct": 0.0,
-                "distance_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "transfer_time_reduction_pct": 0.0,
-                "access_time_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 0.0
-              }
-            }
-          ]
-        },
-        "2": {
-          "section_time_saving_min": 0.0,
-          "ebike_share": 0.25,
-          "EBIKE_SPEED_MULTIPLIER": 1.5,
-          "bike_highways": [
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "19501007",
-                      "19501008"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 13.0
-              }
-            },
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "19501002"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 12.5
-              }
-            },
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "19501004",
-                      "19501005",
-                      "19501006"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 25.0
-              }
-            }
-          ],
-          "mobility_hubs": [
-            {
-              "zones": [
-                "15401012"
-              ],
-              "stops_per_zone": 8,
-              "effects": {
-                "access_time_reduction_pct": 80.0,
-                "transfer_time_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 80.0
-              }
-            }
-          ],
-          "railway_expansions": [
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "19501001",
-                      "19501002",
-                      "19501003",
-                      "19501004",
-                      "19501005",
-                      "19501006",
-                      "19301001",
-                      "19301002",
-                      "19301004",
-                      "19301006",
-                      "19301007",
-                      "19701004",
-                      "19701005"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 0.0,
-                "speed_increase_pct": 0.0,
-                "distance_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 50.0,
-                "transfer_wait_reduction_pct": 42,
-                "transfer_time_reduction_pct": 0.0,
-                "access_time_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 0.0
-              }
-            },
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Zollikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Zumikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Zumikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Egg"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Egg"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Fällanden"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 0.0,
-                "speed_increase_pct": 0.0,
-                "distance_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "transfer_time_reduction_pct": 0.0,
-                "access_time_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 0.0
-              }
-            }
-          ]
-        },
-        "3": {
-          "section_time_saving_min": 0.0,
-          "ebike_share": 0.25,
-          "EBIKE_SPEED_MULTIPLIER": 1.5,
-          "bike_highways": [
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "19501007",
-                      "19501008"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 13.0
-              }
-            },
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "19501002"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 12.5
-              }
-            },
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "19501004",
-                      "19501005",
-                      "19501006"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 25.0
-              }
-            }
-          ],
-          "mobility_hubs": [
-            {
-              "zones": [
-                "15401012"
-              ],
-              "stops_per_zone": 8,
-              "effects": {
-                "access_time_reduction_pct": 40.5,
-                "transfer_time_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 40.5
-              }
-            },
-            {
-              "zones": [
-                "15401012"
-              ],
-              "stops_per_zone": 8,
-              "effects": {
-                "access_time_reduction_pct": 80.0,
-                "transfer_time_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 80.0
-              }
-            }
-          ],
-          "railway_expansions": [
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "grid_id": [
-                      "15401012"
-                    ]
-                  },
-                  "destination": {
-                    "grid_id": [
-                      "19501001",
-                      "19501002",
-                      "19501003",
-                      "19501004",
-                      "19501005",
-                      "19501006",
-                      "19301001",
-                      "19301002",
-                      "19301004",
-                      "19301006",
-                      "19301007",
-                      "19701004",
-                      "19701005"
-                    ]
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 0.0,
-                "speed_increase_pct": 0.0,
-                "distance_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 50.0,
-                "transfer_wait_reduction_pct": 42,
-                "transfer_time_reduction_pct": 0.0,
-                "access_time_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 0.0
-              }
-            },
-            {
-              "area_pairs": [
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Zollikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Zumikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zürich"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Zumikon"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zollikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Zumikon"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Maur"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Küsnacht (ZH)"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Egg"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Maur"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Egg"
-                  },
-                  "destination": {
-                    "municipality_name": "Fällanden"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Egg"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                },
-                {
-                  "origin": {
-                    "municipality_name": "Fällanden"
-                  },
-                  "destination": {
-                    "municipality_name": "Dübendorf"
-                  }
-                }
-              ],
-              "both_directions": true,
-              "effects": {
-                "travel_time_reduction_pct": 0.0,
-                "speed_increase_pct": 0.0,
-                "distance_reduction_pct": 0.0,
-                "initial_wait_reduction_pct": 0.0,
-                "transfer_wait_reduction_pct": 0.0,
-                "transfer_time_reduction_pct": 0.0,
-                "access_time_reduction_pct": 0.0,
-                "egress_time_reduction_pct": 0.0
-              }
-            }
-          ]
-        }
-      },
-      "section_signatures": {
-        "0": "3c71fe24f97a2511bd266bda4c013f235003cd712b5bd4cf4689b22219276661",
-        "1": "3c71fe24f97a2511bd266bda4c013f235003cd712b5bd4cf4689b22219276661",
-        "2": "3c71fe24f97a2511bd266bda4c013f235003cd712b5bd4cf4689b22219276661",
-        "3": "3c71fe24f97a2511bd266bda4c013f235003cd712b5bd4cf4689b22219276661"
-      },
-      "input_domain": {
-        "PASSENGER_DEMAND_GROWTH": {
-          "minimum": 0.0,
-          "maximum": 0.29,
-          "nominal": 0.0
-        },
-        "PT_ASC_SHIFT": {
-          "minimum": -0.1,
-          "maximum": 0.3,
-          "nominal": 0.0
-        },
-        "BIKE_ASC_SHIFT": {
-          "minimum": -0.5,
-          "maximum": 1.0,
-          "nominal": 0.0
-        },
-        "EBIKE_SHARE": {
-          "minimum": 0.25,
-          "maximum": 0.6,
-          "nominal": 0.25
-        },
-        "ROAD_FREIGHT_GROWTH": {
-          "minimum": 0.0,
-          "maximum": 0.7090232306167814,
-          "nominal": 0.0
-        }
-      },
-      "drive_occupancy": 1.14,
-      "prepared_inputs": {
-        "data/transport/config/mode_choice.json": "b099f6dbfe7c3f2b0f72868ccb0598a0a4b7653ea34cf37a85e1ad1111f13d85",
-        "data/transport/prepared/zones.parquet": "86696f4eed8fb24a1cd8011c332f0ed6a868d65013cddfcf13930b3e11ccd623",
-        "data/transport/prepared/demand.pkl.gz": "c7fa90c312ecad089b5b7ff21d36363283b4c9f2c72fdda7af67d1efd0708994",
-        "data/transport/prepared/skims.pkl.gz": "8c6e321818f13afe85cce069b7df002db2f1c74d33764fda4c175fc689b8d7bf",
-        "data/transport/prepared/assignment_network.pkl": "26cbf5ab36717fedd1d071e1b0be5576415b24a5e64ff976efb959ecaef72d31",
-        "data/transport/prepared/lookups.pkl.gz": "8a571b706449c87a41c58a9fd48b34e0fd6a72cf7f825c69db1eb3a8b6bcd73d",
-        "data/processed/forch_vb_detailed_network.pkl": "e0c4dc4c3e237d49ed327c680ecd9461cdb9a2737f6dbc159bb2adb668d132ad"
-      }
-    },
-    "model_fingerprint": "6d8ca11497df5d9a7f08",
-    "accepted_stage_changes": [
-      {
-        "date": "2026-12-03",
-        "changed": [
-          "stages.2.bike_highways",
-          "stages.2.mobility_hubs",
-          "stages.3.bike_highways",
-          "stages.3.mobility_hubs"
-        ],
-        "note": "Package values changed after training; GP road delays reused, response table rebuilt. Car time savings excluded from the NB05 appraisal."
-      }
-    ]
+    "preparation_seconds": 116.28797729103826
   }
 }

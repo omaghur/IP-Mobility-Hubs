@@ -1,5 +1,5 @@
 ﻿requirement,plan,scenarios,failures,failure_percent,status,accepted,density,coverage,density_threshold
-1: pt_trips >= 43000,baseline,200,85,42.5,Qualifying box,True,1.0,0.4470588235294118,0.75
-1: pt_trips >= 43000,adaptive,200,83,41.5,Qualifying box,True,1.0,0.4578313253012048,0.75
-2: pt_share_trips >= 0.235,baseline,200,106,53.0,Qualifying box,True,1.0,0.5660377358490566,0.75
-2: pt_share_trips >= 0.235,adaptive,200,104,52.0,Qualifying box,True,1.0,0.5769230769230769,0.75
+1: pt_trips >= 43000,baseline,200,73,36.5,Qualifying box,True,1.0,0.589041095890411,0.75
+1: pt_trips >= 43000,adaptive,200,72,36.0,Qualifying box,True,1.0,0.5972222222222222,0.75
+2: pt_share_trips >= 0.235,baseline,200,88,44.0,Qualifying box,True,1.0,0.5454545454545454,0.75
+2: pt_share_trips >= 0.235,adaptive,200,84,42.0,Qualifying box,True,1.0,0.5119047619047619,0.75

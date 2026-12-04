@@ -1,4 +1,4 @@
 ﻿shape1,linear,early,logistic
-linear,,,
-early,,40.0,39.0
-logistic,,39.0,39.0
+linear,39.0,35.0,36.0
+early,36.0,30.0,34.0
+logistic,37.0,34.0,35.0

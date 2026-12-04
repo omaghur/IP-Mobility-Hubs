@@ -1,161 +1,241 @@
 ﻿package,opening_cohort,year,indicator,median
-Stage 1,No opening,1,pt_share,0.33306983408448787
-Stage 1,No opening,2,pt_share,0.33023094894064187
-Stage 1,No opening,3,pt_share,0.3299637910166458
-Stage 1,No opening,4,pt_share,0.3301436107914705
-Stage 1,No opening,5,pt_share,0.3304917741987086
-Stage 1,No opening,6,pt_share,0.3307707872133404
-Stage 1,No opening,7,pt_share,0.33117594717261256
-Stage 1,No opening,8,pt_share,0.3315490055038108
-Stage 1,No opening,9,pt_share,0.33207128972514677
-Stage 1,No opening,10,pt_share,0.3325528331528852
-Stage 1,No opening,11,pt_share,0.3329563185405592
-Stage 1,No opening,12,pt_share,0.3334949578629928
-Stage 1,No opening,13,pt_share,0.33412423833999916
-Stage 1,No opening,14,pt_share,0.33462933700935854
-Stage 1,No opening,15,pt_share,0.33519944894167647
-Stage 1,No opening,16,pt_share,0.3357506921369109
-Stage 1,No opening,17,pt_share,0.33634458371753817
-Stage 1,No opening,18,pt_share,0.3370502577839966
-Stage 1,No opening,19,pt_share,0.33776393156014745
-Stage 1,No opening,20,pt_share,0.33837027296611677
-Stage 1,No opening,21,pt_share,0.3389806631895328
-Stage 1,No opening,22,pt_share,0.3395652273240542
-Stage 1,No opening,23,pt_share,0.34020595856685
-Stage 1,No opening,24,pt_share,0.3408503035602324
-Stage 1,No opening,25,pt_share,0.341531372615599
-Stage 1,No opening,26,pt_share,0.34213686891277223
-Stage 1,No opening,27,pt_share,0.342776689395236
-Stage 1,No opening,28,pt_share,0.34346550842471824
-Stage 1,No opening,29,pt_share,0.34416691499045393
-Stage 1,No opening,30,pt_share,0.3448672357725535
-Stage 1,No opening,31,pt_share,0.3455663196386327
-Stage 1,No opening,32,pt_share,0.346476330449709
-Stage 1,No opening,33,pt_share,0.34739858096958737
-Stage 1,No opening,34,pt_share,0.34823769507311547
-Stage 1,No opening,35,pt_share,0.3489090097846761
-Stage 1,No opening,36,pt_share,0.34958020742797047
-Stage 1,No opening,37,pt_share,0.3502528590791152
-Stage 1,No opening,38,pt_share,0.35085822709748826
-Stage 1,No opening,39,pt_share,0.3513301335107406
-Stage 1,No opening,40,pt_share,0.35179793257859515
-Stage 1,No opening,1,pt_journey_time_min,27.167451846608902
-Stage 1,No opening,2,pt_journey_time_min,27.144391171422946
-Stage 1,No opening,3,pt_journey_time_min,27.143266604774098
-Stage 1,No opening,4,pt_journey_time_min,27.14682351643593
-Stage 1,No opening,5,pt_journey_time_min,27.15212319944017
-Stage 1,No opening,6,pt_journey_time_min,27.156074324640535
-Stage 1,No opening,7,pt_journey_time_min,27.15097436577404
-Stage 1,No opening,8,pt_journey_time_min,27.15554257547855
-Stage 1,No opening,9,pt_journey_time_min,27.16035654822636
-Stage 1,No opening,10,pt_journey_time_min,27.16838911367481
-Stage 1,No opening,11,pt_journey_time_min,27.1733926963893
-Stage 1,No opening,12,pt_journey_time_min,27.17799549919701
-Stage 1,No opening,13,pt_journey_time_min,27.185266166146913
-Stage 1,No opening,14,pt_journey_time_min,27.19222007575723
-Stage 1,No opening,15,pt_journey_time_min,27.199446705492292
-Stage 1,No opening,16,pt_journey_time_min,27.203649928408524
-Stage 1,No opening,17,pt_journey_time_min,27.207733358281903
-Stage 1,No opening,18,pt_journey_time_min,27.214222520213376
-Stage 1,No opening,19,pt_journey_time_min,27.218152704076743
-Stage 1,No opening,20,pt_journey_time_min,27.22396028771244
-Stage 1,No opening,21,pt_journey_time_min,27.228080064503473
-Stage 1,No opening,22,pt_journey_time_min,27.230094075105313
-Stage 1,No opening,23,pt_journey_time_min,27.23376696000821
-Stage 1,No opening,24,pt_journey_time_min,27.24025907466516
-Stage 1,No opening,25,pt_journey_time_min,27.245680320743507
-Stage 1,No opening,26,pt_journey_time_min,27.25270571999514
-Stage 1,No opening,27,pt_journey_time_min,27.260225895465325
-Stage 1,No opening,28,pt_journey_time_min,27.26608688862885
-Stage 1,No opening,29,pt_journey_time_min,27.269950225926678
-Stage 1,No opening,30,pt_journey_time_min,27.27440577025221
-Stage 1,No opening,31,pt_journey_time_min,27.280017126049792
-Stage 1,No opening,32,pt_journey_time_min,27.286744022274902
-Stage 1,No opening,33,pt_journey_time_min,27.29279479500515
-Stage 1,No opening,34,pt_journey_time_min,27.298663973056772
-Stage 1,No opening,35,pt_journey_time_min,27.305073230869617
-Stage 1,No opening,36,pt_journey_time_min,27.311379625449884
-Stage 1,No opening,37,pt_journey_time_min,27.31761398334472
-Stage 1,No opening,38,pt_journey_time_min,27.323653864062138
-Stage 1,No opening,39,pt_journey_time_min,27.32873649505234
-Stage 1,No opening,40,pt_journey_time_min,27.3343240990728
-Stage 2,Early opening (≤ Y15),1,car_share,0.49252473458284024
-Stage 2,Early opening (≤ Y15),2,car_share,0.48806824613708233
-Stage 2,Early opening (≤ Y15),3,car_share,0.4858832494583212
-Stage 2,Early opening (≤ Y15),4,car_share,0.4840300943643181
-Stage 2,Early opening (≤ Y15),5,car_share,0.4823166979674923
-Stage 2,Early opening (≤ Y15),6,car_share,0.480804095991334
-Stage 2,Early opening (≤ Y15),7,car_share,0.47932129601384577
-Stage 2,Early opening (≤ Y15),8,car_share,0.4778442025825642
-Stage 2,Early opening (≤ Y15),9,car_share,0.47632341913078047
-Stage 2,Early opening (≤ Y15),10,car_share,0.4748908753888745
-Stage 2,Early opening (≤ Y15),11,car_share,0.4734010782325698
-Stage 2,Early opening (≤ Y15),12,car_share,0.47196296055788134
-Stage 2,Early opening (≤ Y15),13,car_share,0.470631971022588
-Stage 2,Early opening (≤ Y15),14,car_share,0.46930749904769986
-Stage 2,Early opening (≤ Y15),15,car_share,0.46786676181157527
-Stage 2,Early opening (≤ Y15),16,car_share,0.4664888729842692
-Stage 2,Early opening (≤ Y15),17,car_share,0.4651763087209031
-Stage 2,Early opening (≤ Y15),18,car_share,0.46390343034675907
-Stage 2,Early opening (≤ Y15),19,car_share,0.4626198596034665
-Stage 2,Early opening (≤ Y15),20,car_share,0.46135274150301875
-Stage 2,Early opening (≤ Y15),21,car_share,0.4601007305816491
-Stage 2,Early opening (≤ Y15),22,car_share,0.4587878962383415
-Stage 2,Early opening (≤ Y15),23,car_share,0.45748951048846326
-Stage 2,Early opening (≤ Y15),24,car_share,0.45629214964229714
-Stage 2,Early opening (≤ Y15),25,car_share,0.4551166021699956
-Stage 2,Early opening (≤ Y15),26,car_share,0.4539314235026879
-Stage 2,Early opening (≤ Y15),27,car_share,0.45270330881025167
-Stage 2,Early opening (≤ Y15),28,car_share,0.451517900535065
-Stage 2,Early opening (≤ Y15),29,car_share,0.4503504357206425
-Stage 2,Early opening (≤ Y15),30,car_share,0.44913378840910273
-Stage 2,Early opening (≤ Y15),31,car_share,0.4479462873976963
-Stage 2,Early opening (≤ Y15),32,car_share,0.4468770394418229
-Stage 2,Early opening (≤ Y15),33,car_share,0.4456302963172696
-Stage 2,Early opening (≤ Y15),34,car_share,0.44452554446324205
-Stage 2,Early opening (≤ Y15),35,car_share,0.4433744934854994
-Stage 2,Early opening (≤ Y15),36,car_share,0.442287754581943
-Stage 2,Early opening (≤ Y15),37,car_share,0.44121855737986204
-Stage 2,Early opening (≤ Y15),38,car_share,0.4400544069344825
-Stage 2,Early opening (≤ Y15),39,car_share,0.43878002851298037
-Stage 2,Early opening (≤ Y15),40,car_share,0.4375169886108681
-Stage 2,Early opening (≤ Y15),1,pt_journey_time_min,27.167451846608902
-Stage 2,Early opening (≤ Y15),2,pt_journey_time_min,27.144391171422946
-Stage 2,Early opening (≤ Y15),3,pt_journey_time_min,27.143266604774098
-Stage 2,Early opening (≤ Y15),4,pt_journey_time_min,27.14682351643593
-Stage 2,Early opening (≤ Y15),5,pt_journey_time_min,27.15212319944017
-Stage 2,Early opening (≤ Y15),6,pt_journey_time_min,27.156074324640535
-Stage 2,Early opening (≤ Y15),7,pt_journey_time_min,27.15097436577404
-Stage 2,Early opening (≤ Y15),8,pt_journey_time_min,27.15554257547855
-Stage 2,Early opening (≤ Y15),9,pt_journey_time_min,27.16035654822636
-Stage 2,Early opening (≤ Y15),10,pt_journey_time_min,27.16838911367481
-Stage 2,Early opening (≤ Y15),11,pt_journey_time_min,27.1733926963893
-Stage 2,Early opening (≤ Y15),12,pt_journey_time_min,27.17799549919701
-Stage 2,Early opening (≤ Y15),13,pt_journey_time_min,27.185266166146913
-Stage 2,Early opening (≤ Y15),14,pt_journey_time_min,27.19222007575723
-Stage 2,Early opening (≤ Y15),15,pt_journey_time_min,27.199446705492292
-Stage 2,Early opening (≤ Y15),16,pt_journey_time_min,27.203649928408524
-Stage 2,Early opening (≤ Y15),17,pt_journey_time_min,27.207733358281903
-Stage 2,Early opening (≤ Y15),18,pt_journey_time_min,27.214222520213376
-Stage 2,Early opening (≤ Y15),19,pt_journey_time_min,27.218152704076743
-Stage 2,Early opening (≤ Y15),20,pt_journey_time_min,27.22396028771244
-Stage 2,Early opening (≤ Y15),21,pt_journey_time_min,27.228080064503473
-Stage 2,Early opening (≤ Y15),22,pt_journey_time_min,27.230094075105313
-Stage 2,Early opening (≤ Y15),23,pt_journey_time_min,27.23376696000821
-Stage 2,Early opening (≤ Y15),24,pt_journey_time_min,27.24025907466516
-Stage 2,Early opening (≤ Y15),25,pt_journey_time_min,27.245680320743507
-Stage 2,Early opening (≤ Y15),26,pt_journey_time_min,27.25270571999514
-Stage 2,Early opening (≤ Y15),27,pt_journey_time_min,27.260225895465325
-Stage 2,Early opening (≤ Y15),28,pt_journey_time_min,27.26608688862885
-Stage 2,Early opening (≤ Y15),29,pt_journey_time_min,27.269950225926678
-Stage 2,Early opening (≤ Y15),30,pt_journey_time_min,27.27440577025221
-Stage 2,Early opening (≤ Y15),31,pt_journey_time_min,27.280017126049792
-Stage 2,Early opening (≤ Y15),32,pt_journey_time_min,27.286744022274902
-Stage 2,Early opening (≤ Y15),33,pt_journey_time_min,27.29279479500515
-Stage 2,Early opening (≤ Y15),34,pt_journey_time_min,27.298663973056772
-Stage 2,Early opening (≤ Y15),35,pt_journey_time_min,27.305073230869617
-Stage 2,Early opening (≤ Y15),36,pt_journey_time_min,27.311379625449884
-Stage 2,Early opening (≤ Y15),37,pt_journey_time_min,27.31761398334472
-Stage 2,Early opening (≤ Y15),38,pt_journey_time_min,27.323653864062138
-Stage 2,Early opening (≤ Y15),39,pt_journey_time_min,27.32873649505234
-Stage 2,Early opening (≤ Y15),40,pt_journey_time_min,27.3343240990728
+Stage 1,No opening,1,pt_share,0.34008232876869415
+Stage 1,No opening,2,pt_share,0.33690176576380004
+Stage 1,No opening,3,pt_share,0.3366412239772624
+Stage 1,No opening,4,pt_share,0.3366708612402447
+Stage 1,No opening,5,pt_share,0.3369270309360486
+Stage 1,No opening,6,pt_share,0.33729577750536305
+Stage 1,No opening,7,pt_share,0.3383168569396666
+Stage 1,No opening,8,pt_share,0.3387640859119664
+Stage 1,No opening,9,pt_share,0.3393059917752953
+Stage 1,No opening,10,pt_share,0.33994415633396624
+Stage 1,No opening,11,pt_share,0.3403992082520086
+Stage 1,No opening,12,pt_share,0.34094713185450454
+Stage 1,No opening,13,pt_share,0.3415270121414582
+Stage 1,No opening,14,pt_share,0.34211875642724576
+Stage 1,No opening,15,pt_share,0.34274658587598344
+Stage 1,No opening,16,pt_share,0.3434461605822277
+Stage 1,No opening,17,pt_share,0.3440126523669976
+Stage 1,No opening,18,pt_share,0.3444714714656916
+Stage 1,No opening,19,pt_share,0.3450407613906867
+Stage 1,No opening,20,pt_share,0.3457233582851937
+Stage 1,No opening,21,pt_share,0.3463976434391405
+Stage 1,No opening,22,pt_share,0.3470951567116637
+Stage 1,No opening,23,pt_share,0.3476807200338481
+Stage 1,No opening,24,pt_share,0.3483479536548567
+Stage 1,No opening,25,pt_share,0.3490801745146199
+Stage 1,No opening,26,pt_share,0.3498030661472119
+Stage 1,No opening,27,pt_share,0.3504508535300607
+Stage 1,No opening,28,pt_share,0.35111205490324837
+Stage 1,No opening,29,pt_share,0.35193822255834417
+Stage 1,No opening,30,pt_share,0.352787491740582
+Stage 1,No opening,31,pt_share,0.35363411669551215
+Stage 1,No opening,32,pt_share,0.3544583466907393
+Stage 1,No opening,33,pt_share,0.3551802731552145
+Stage 1,No opening,34,pt_share,0.3558671250314266
+Stage 1,No opening,35,pt_share,0.3565915268259881
+Stage 1,No opening,36,pt_share,0.3573657862331686
+Stage 1,No opening,37,pt_share,0.3582672294736412
+Stage 1,No opening,38,pt_share,0.3589397360789982
+Stage 1,No opening,39,pt_share,0.35959016203999583
+Stage 1,No opening,40,pt_share,0.3602378642612112
+Stage 1,No opening,1,pt_journey_time_min,27.3289003950152
+Stage 1,No opening,2,pt_journey_time_min,27.301078780743378
+Stage 1,No opening,3,pt_journey_time_min,27.301630500783922
+Stage 1,No opening,4,pt_journey_time_min,27.304545008422057
+Stage 1,No opening,5,pt_journey_time_min,27.31048968455478
+Stage 1,No opening,6,pt_journey_time_min,27.315227866315617
+Stage 1,No opening,7,pt_journey_time_min,27.31927263273973
+Stage 1,No opening,8,pt_journey_time_min,27.324858478160937
+Stage 1,No opening,9,pt_journey_time_min,27.32965001050757
+Stage 1,No opening,10,pt_journey_time_min,27.335173212080146
+Stage 1,No opening,11,pt_journey_time_min,27.340905274767763
+Stage 1,No opening,12,pt_journey_time_min,27.347422066404526
+Stage 1,No opening,13,pt_journey_time_min,27.355589637272857
+Stage 1,No opening,14,pt_journey_time_min,27.362612699841613
+Stage 1,No opening,15,pt_journey_time_min,27.367610253855645
+Stage 1,No opening,16,pt_journey_time_min,27.373090228890653
+Stage 1,No opening,17,pt_journey_time_min,27.37951674178437
+Stage 1,No opening,18,pt_journey_time_min,27.38447730920709
+Stage 1,No opening,19,pt_journey_time_min,27.388663895715535
+Stage 1,No opening,20,pt_journey_time_min,27.393987429812732
+Stage 1,No opening,21,pt_journey_time_min,27.401699976554596
+Stage 1,No opening,22,pt_journey_time_min,27.408631594587632
+Stage 1,No opening,23,pt_journey_time_min,27.41557294522217
+Stage 1,No opening,24,pt_journey_time_min,27.421520498814058
+Stage 1,No opening,25,pt_journey_time_min,27.42555624157358
+Stage 1,No opening,26,pt_journey_time_min,27.432234969983504
+Stage 1,No opening,27,pt_journey_time_min,27.44072657598255
+Stage 1,No opening,28,pt_journey_time_min,27.448940837374714
+Stage 1,No opening,29,pt_journey_time_min,27.4541600949455
+Stage 1,No opening,30,pt_journey_time_min,27.458985991473632
+Stage 1,No opening,31,pt_journey_time_min,27.465222040345672
+Stage 1,No opening,32,pt_journey_time_min,27.471369735278916
+Stage 1,No opening,33,pt_journey_time_min,27.478612711275908
+Stage 1,No opening,34,pt_journey_time_min,27.48534833096631
+Stage 1,No opening,35,pt_journey_time_min,27.49050633834102
+Stage 1,No opening,36,pt_journey_time_min,27.49562908178811
+Stage 1,No opening,37,pt_journey_time_min,27.501531954580102
+Stage 1,No opening,38,pt_journey_time_min,27.508040837564735
+Stage 1,No opening,39,pt_journey_time_min,27.51563824934647
+Stage 1,No opening,40,pt_journey_time_min,27.52287534109162
+Stage 1,Late opening (> Y25),1,pt_share,0.34008232876869415
+Stage 1,Late opening (> Y25),2,pt_share,0.34319885863023114
+Stage 1,Late opening (> Y25),3,pt_share,0.34535973633291217
+Stage 1,Late opening (> Y25),4,pt_share,0.3473909542396104
+Stage 1,Late opening (> Y25),5,pt_share,0.3493547788845586
+Stage 1,Late opening (> Y25),6,pt_share,0.3512744719731946
+Stage 1,Late opening (> Y25),7,pt_share,0.3536834469403753
+Stage 1,Late opening (> Y25),8,pt_share,0.3555393710484716
+Stage 1,Late opening (> Y25),9,pt_share,0.35737351314900545
+Stage 1,Late opening (> Y25),10,pt_share,0.35918895246628646
+Stage 1,Late opening (> Y25),11,pt_share,0.36098792945913194
+Stage 1,Late opening (> Y25),12,pt_share,0.3627721395687895
+Stage 1,Late opening (> Y25),13,pt_share,0.364542906783367
+Stage 1,Late opening (> Y25),14,pt_share,0.3663012920503027
+Stage 1,Late opening (> Y25),15,pt_share,0.3680481640933741
+Stage 1,Late opening (> Y25),16,pt_share,0.36979932258399484
+Stage 1,Late opening (> Y25),17,pt_share,0.3715416671849263
+Stage 1,Late opening (> Y25),18,pt_share,0.37327367771007536
+Stage 1,Late opening (> Y25),19,pt_share,0.3750078400824821
+Stage 1,Late opening (> Y25),20,pt_share,0.3767334426457257
+Stage 1,Late opening (> Y25),21,pt_share,0.3784487069055268
+Stage 1,Late opening (> Y25),22,pt_share,0.3801487781911304
+Stage 1,Late opening (> Y25),23,pt_share,0.38183975719865015
+Stage 1,Late opening (> Y25),24,pt_share,0.3835219017629121
+Stage 1,Late opening (> Y25),25,pt_share,0.38519544843540354
+Stage 1,Late opening (> Y25),26,pt_share,0.38686061544125283
+Stage 1,Late opening (> Y25),27,pt_share,0.3885176051048521
+Stage 1,Late opening (> Y25),28,pt_share,0.3901666058569755
+Stage 1,Late opening (> Y25),29,pt_share,0.3918166772128938
+Stage 1,Late opening (> Y25),30,pt_share,0.39351607437525454
+Stage 1,Late opening (> Y25),31,pt_share,0.3952069293285151
+Stage 1,Late opening (> Y25),32,pt_share,0.39689652521395047
+Stage 1,Late opening (> Y25),33,pt_share,0.39858961199278586
+Stage 1,Late opening (> Y25),34,pt_share,0.40027473114942536
+Stage 1,Late opening (> Y25),35,pt_share,0.4019520113602877
+Stage 1,Late opening (> Y25),36,pt_share,0.4036216036028543
+Stage 1,Late opening (> Y25),37,pt_share,0.40528365345747663
+Stage 1,Late opening (> Y25),38,pt_share,0.406998627867277
+Stage 1,Late opening (> Y25),39,pt_share,0.40867271514964987
+Stage 1,Late opening (> Y25),40,pt_share,0.41044787839087615
+Stage 1,Late opening (> Y25),1,pt_journey_time_min,27.3289003950152
+Stage 1,Late opening (> Y25),2,pt_journey_time_min,27.241154773905222
+Stage 1,Late opening (> Y25),3,pt_journey_time_min,27.217927156034133
+Stage 1,Late opening (> Y25),4,pt_journey_time_min,27.20278629886114
+Stage 1,Late opening (> Y25),5,pt_journey_time_min,27.191557680387064
+Stage 1,Late opening (> Y25),6,pt_journey_time_min,27.18269457737826
+Stage 1,Late opening (> Y25),7,pt_journey_time_min,27.17302340893444
+Stage 1,Late opening (> Y25),8,pt_journey_time_min,27.166765923758277
+Stage 1,Late opening (> Y25),9,pt_journey_time_min,27.161364345413276
+Stage 1,Late opening (> Y25),10,pt_journey_time_min,27.156626934323867
+Stage 1,Late opening (> Y25),11,pt_journey_time_min,27.15241693525836
+Stage 1,Late opening (> Y25),12,pt_journey_time_min,27.148633180613384
+Stage 1,Late opening (> Y25),13,pt_journey_time_min,27.14519864885601
+Stage 1,Late opening (> Y25),14,pt_journey_time_min,27.14205332965766
+Stage 1,Late opening (> Y25),15,pt_journey_time_min,27.139149571093185
+Stage 1,Late opening (> Y25),16,pt_journey_time_min,27.13603512649547
+Stage 1,Late opening (> Y25),17,pt_journey_time_min,27.133030843959972
+Stage 1,Late opening (> Y25),18,pt_journey_time_min,27.130165236344666
+Stage 1,Late opening (> Y25),19,pt_journey_time_min,27.127081915576614
+Stage 1,Late opening (> Y25),20,pt_journey_time_min,27.124049740288985
+Stage 1,Late opening (> Y25),21,pt_journey_time_min,27.121084950335863
+Stage 1,Late opening (> Y25),22,pt_journey_time_min,27.118093994868836
+Stage 1,Late opening (> Y25),23,pt_journey_time_min,27.11515574412507
+Stage 1,Late opening (> Y25),24,pt_journey_time_min,27.112260445943452
+Stage 1,Late opening (> Y25),25,pt_journey_time_min,27.109399684209556
+Stage 1,Late opening (> Y25),26,pt_journey_time_min,27.106566171003962
+Stage 1,Late opening (> Y25),27,pt_journey_time_min,27.103753577015375
+Stage 1,Late opening (> Y25),28,pt_journey_time_min,27.10095639203679
+Stage 1,Late opening (> Y25),29,pt_journey_time_min,27.09833627292784
+Stage 1,Late opening (> Y25),30,pt_journey_time_min,27.096784959119134
+Stage 1,Late opening (> Y25),31,pt_journey_time_min,27.095207822269742
+Stage 1,Late opening (> Y25),32,pt_journey_time_min,27.093757175163567
+Stage 1,Late opening (> Y25),33,pt_journey_time_min,27.092523013073006
+Stage 1,Late opening (> Y25),34,pt_journey_time_min,27.091255037879137
+Stage 1,Late opening (> Y25),35,pt_journey_time_min,27.08995147753489
+Stage 1,Late opening (> Y25),36,pt_journey_time_min,27.088611402768834
+Stage 1,Late opening (> Y25),37,pt_journey_time_min,27.08723409815653
+Stage 1,Late opening (> Y25),38,pt_journey_time_min,27.086127832518073
+Stage 1,Late opening (> Y25),39,pt_journey_time_min,27.08515863098986
+Stage 1,Late opening (> Y25),40,pt_journey_time_min,27.085268600610362
+Stage 2,Early opening (≤ Y15),1,car_share,0.48389581168826795
+Stage 2,Early opening (≤ Y15),2,car_share,0.47964875397352397
+Stage 2,Early opening (≤ Y15),3,car_share,0.47756697180051555
+Stage 2,Early opening (≤ Y15),4,car_share,0.475615628532032
+Stage 2,Early opening (≤ Y15),5,car_share,0.47394618542671274
+Stage 2,Early opening (≤ Y15),6,car_share,0.47223440651569
+Stage 2,Early opening (≤ Y15),7,car_share,0.470069544560599
+Stage 2,Early opening (≤ Y15),8,car_share,0.4684877102916448
+Stage 2,Early opening (≤ Y15),9,car_share,0.46691473973914566
+Stage 2,Early opening (≤ Y15),10,car_share,0.46536994107341756
+Stage 2,Early opening (≤ Y15),11,car_share,0.46379001616853843
+Stage 2,Early opening (≤ Y15),12,car_share,0.4622904184383587
+Stage 2,Early opening (≤ Y15),13,car_share,0.46088446328851745
+Stage 2,Early opening (≤ Y15),14,car_share,0.45953031896003765
+Stage 2,Early opening (≤ Y15),15,car_share,0.4581991191511938
+Stage 2,Early opening (≤ Y15),16,car_share,0.4568014589541637
+Stage 2,Early opening (≤ Y15),17,car_share,0.45543633437549313
+Stage 2,Early opening (≤ Y15),18,car_share,0.454065964590883
+Stage 2,Early opening (≤ Y15),19,car_share,0.4526530505180946
+Stage 2,Early opening (≤ Y15),20,car_share,0.45134642908128353
+Stage 2,Early opening (≤ Y15),21,car_share,0.45009010379167425
+Stage 2,Early opening (≤ Y15),22,car_share,0.44881423362888223
+Stage 2,Early opening (≤ Y15),23,car_share,0.447555948783234
+Stage 2,Early opening (≤ Y15),24,car_share,0.44635007892318473
+Stage 2,Early opening (≤ Y15),25,car_share,0.4450464690933921
+Stage 2,Early opening (≤ Y15),26,car_share,0.44382355569592497
+Stage 2,Early opening (≤ Y15),27,car_share,0.44271242649744236
+Stage 2,Early opening (≤ Y15),28,car_share,0.4414902801706427
+Stage 2,Early opening (≤ Y15),29,car_share,0.440115687136914
+Stage 2,Early opening (≤ Y15),30,car_share,0.43870840560295793
+Stage 2,Early opening (≤ Y15),31,car_share,0.43734386192441943
+Stage 2,Early opening (≤ Y15),32,car_share,0.43607946679009796
+Stage 2,Early opening (≤ Y15),33,car_share,0.4347770879484374
+Stage 2,Early opening (≤ Y15),34,car_share,0.43336799996139314
+Stage 2,Early opening (≤ Y15),35,car_share,0.43198597658368965
+Stage 2,Early opening (≤ Y15),36,car_share,0.430674811343341
+Stage 2,Early opening (≤ Y15),37,car_share,0.4294874343087902
+Stage 2,Early opening (≤ Y15),38,car_share,0.4282869595195343
+Stage 2,Early opening (≤ Y15),39,car_share,0.4271331227097852
+Stage 2,Early opening (≤ Y15),40,car_share,0.42581082144097626
+Stage 2,Early opening (≤ Y15),1,pt_journey_time_min,27.3289003950152
+Stage 2,Early opening (≤ Y15),2,pt_journey_time_min,27.300333788017618
+Stage 2,Early opening (≤ Y15),3,pt_journey_time_min,27.300125015345536
+Stage 2,Early opening (≤ Y15),4,pt_journey_time_min,27.30381874487897
+Stage 2,Early opening (≤ Y15),5,pt_journey_time_min,27.309157260564646
+Stage 2,Early opening (≤ Y15),6,pt_journey_time_min,27.31501601981126
+Stage 2,Early opening (≤ Y15),7,pt_journey_time_min,27.318585140662755
+Stage 2,Early opening (≤ Y15),8,pt_journey_time_min,27.324534738960146
+Stage 2,Early opening (≤ Y15),9,pt_journey_time_min,27.32935237691212
+Stage 2,Early opening (≤ Y15),10,pt_journey_time_min,27.332910231693468
+Stage 2,Early opening (≤ Y15),11,pt_journey_time_min,27.339694734201586
+Stage 2,Early opening (≤ Y15),12,pt_journey_time_min,27.346232977935408
+Stage 2,Early opening (≤ Y15),13,pt_journey_time_min,27.354776555505033
+Stage 2,Early opening (≤ Y15),14,pt_journey_time_min,27.36093261232891
+Stage 2,Early opening (≤ Y15),15,pt_journey_time_min,27.36705309445447
+Stage 2,Early opening (≤ Y15),16,pt_journey_time_min,27.372074944687064
+Stage 2,Early opening (≤ Y15),17,pt_journey_time_min,27.376596923608332
+Stage 2,Early opening (≤ Y15),18,pt_journey_time_min,27.380969341383555
+Stage 2,Early opening (≤ Y15),19,pt_journey_time_min,27.38694336582092
+Stage 2,Early opening (≤ Y15),20,pt_journey_time_min,27.39324265076231
+Stage 2,Early opening (≤ Y15),21,pt_journey_time_min,27.399783266771855
+Stage 2,Early opening (≤ Y15),22,pt_journey_time_min,27.406072541916778
+Stage 2,Early opening (≤ Y15),23,pt_journey_time_min,27.412299457566476
+Stage 2,Early opening (≤ Y15),24,pt_journey_time_min,27.41846107771628
+Stage 2,Early opening (≤ Y15),25,pt_journey_time_min,27.423907602657593
+Stage 2,Early opening (≤ Y15),26,pt_journey_time_min,27.43132886577849
+Stage 2,Early opening (≤ Y15),27,pt_journey_time_min,27.438983787631983
+Stage 2,Early opening (≤ Y15),28,pt_journey_time_min,27.443569794524084
+Stage 2,Early opening (≤ Y15),29,pt_journey_time_min,27.44803429660829
+Stage 2,Early opening (≤ Y15),30,pt_journey_time_min,27.453835658344204
+Stage 2,Early opening (≤ Y15),31,pt_journey_time_min,27.461049869582737
+Stage 2,Early opening (≤ Y15),32,pt_journey_time_min,27.468212468049693
+Stage 2,Early opening (≤ Y15),33,pt_journey_time_min,27.476180958891412
+Stage 2,Early opening (≤ Y15),34,pt_journey_time_min,27.48322799445517
+Stage 2,Early opening (≤ Y15),35,pt_journey_time_min,27.488644249679403
+Stage 2,Early opening (≤ Y15),36,pt_journey_time_min,27.49397342802098
+Stage 2,Early opening (≤ Y15),37,pt_journey_time_min,27.500152182530556
+Stage 2,Early opening (≤ Y15),38,pt_journey_time_min,27.50710411168348
+Stage 2,Early opening (≤ Y15),39,pt_journey_time_min,27.514675252686438
+Stage 2,Early opening (≤ Y15),40,pt_journey_time_min,27.521435635724828

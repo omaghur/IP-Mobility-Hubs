@@ -1,8 +1,8 @@
 ﻿plan,all_requirements_met_percent,mean_failure_years,median_failure_years,p90_failure_years
-baseline,43.5,9.695,4.0,21.0
-static1,43.5,9.68,4.0,21.0
-static2,44.0,9.665,4.0,21.0
-static3,45.0,9.6,3.5,21.0
-staged1,44.0,9.665,4.0,21.0
-staged2,44.0,9.665,4.0,21.0
-adaptive,45.0,9.6,3.5,21.0
+baseline,54.0,7.905,0.0,21.0
+static1,54.0,7.935,0.0,21.0
+static2,55.50000000000001,7.85,0.0,21.0
+static3,55.50000000000001,7.84,0.0,21.0
+staged1,55.50000000000001,7.85,0.0,21.0
+staged2,55.50000000000001,7.85,0.0,21.0
+adaptive,55.50000000000001,7.84,0.0,21.0
